@@ -1,0 +1,22 @@
+name: search_files
+description: "Search for files by name"
+triggers:
+  - "find.*file"
+  - "search.*file"
+  - "locate.*file"
+  - "where is"
+  - "location of"
+params:
+  - name: filename
+    default: "*"
+    pattern: "(?:location of|find|search(?: for)?|locate|where is(?: the)?)\\s+(?:(?:a|the)\\s+)?(?:file\\s+)?['\"]?([^'\"\\s]+)['\"]?"
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Search for {filename} in {path}"
+    args:
+      command: "find {path} -name '{filename}' -type f 2>/dev/null | head -50"
+  - tool: summarize
+    args:
+      template: "Search completed for {filename} in {path}"

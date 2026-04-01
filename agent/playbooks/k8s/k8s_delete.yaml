@@ -1,0 +1,20 @@
+name: k8s_delete
+description: "Delete a Kubernetes resource"
+triggers:
+  - "kubectl delete"
+  - "delete pod"
+  - "delete deployment"
+  - "delete service"
+  - "remove pod"
+params:
+  - name: name
+    default: ""
+steps:
+  - tool: run_command
+    description: "Delete resource {name}"
+    confirm: true
+    args:
+      command: "kubectl delete {name}"
+  - tool: summarize
+    args:
+      template: "Deleted Kubernetes resource {name}"

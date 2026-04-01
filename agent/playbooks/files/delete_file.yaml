@@ -1,0 +1,20 @@
+name: delete_file
+description: "Delete a file (with confirmation)"
+triggers:
+  - "delete.*file"
+  - "remove.*file"
+  - "rm "
+params:
+  - name: path
+    default: ""
+    pattern: "(?:delete|remove|rm)\\s+(.*)(?:\\s+file)?"
+steps:
+  - tool: file_ops
+    description: "Delete file {path}"
+    confirm: true
+    args:
+      operation: "delete_file"
+      path: "{path}"
+  - tool: summarize
+    args:
+      template: "Deleted file {path}"

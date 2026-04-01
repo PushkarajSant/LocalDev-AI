@@ -1,0 +1,1583 @@
+﻿agent-1  | INFO:     Will watch for changes in these directories: ['/app']
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | INFO:     Started reloader process [1] using WatchFiles
+agent-1  | INFO:     Started server process [8]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | 2026-03-11 05:39:39 [INFO] main: Starting LocalDev AI Agent...
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered tool: run_command
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered tool: file_ops
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered tool: package_installer
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered tool: project_scaffold
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered tool: doc_generator
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered tool: system_info
+agent-1  | 2026-03-11 05:39:39 [INFO] tools.registry: Registered 6 tools
+agent-1  | 2026-03-11 05:39:39 [INFO] main: Registered 6 tools
+agent-1  | 2026-03-11 05:39:40 [INFO] core.playbook_engine: Loaded 43 playbooks from /app/playbooks
+agent-1  | 2026-03-11 05:39:40 [INFO] core.agent: Playbook engine initialized: 43 playbooks loaded
+agent-1  | 2026-03-11 05:39:40 [INFO] main: Loaded 43 playbooks
+agent-1  | 2026-03-11 05:39:40 [INFO] tools.system_info: Collected system information (host_info=True)
+agent-1  | 2026-03-11 05:39:40 [INFO] main: System context collected
+agent-1  | 2026-03-11 05:39:40 [INFO] main: Workspace ready: /workspace
+agent-1  | INFO:     Application startup complete.
+agent-1  | 2026-03-11 05:40:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:40:07 [INFO] main: GET /api/health ΓåÆ 200 (28ms)
+agent-1  | INFO:     172.18.0.4:54472 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:40:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:40:09 [INFO] main: GET /api/health ΓåÆ 200 (21ms)
+agent-1  | INFO:     127.0.0.1:57270 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:17 [INFO] main: GET /api/workspace ΓåÆ 200 (61656ms)
+agent-1  | INFO:     172.18.0.4:54476 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/workspace ΓåÆ 200 (4394ms)
+agent-1  | INFO:     172.18.0.4:52954 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (4711ms)
+agent-1  | INFO:     172.18.0.4:54484 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (287ms)
+agent-1  | INFO:     172.18.0.4:52952 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (266ms)
+agent-1  | INFO:     172.18.0.4:56372 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (258ms)
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:56384 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (244ms)
+agent-1  | INFO:     172.18.0.4:52426 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (236ms)
+agent-1  | INFO:     172.18.0.4:41808 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (252ms)
+agent-1  | INFO:     172.18.0.4:41816 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (241ms)
+agent-1  | INFO:     172.18.0.4:41830 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:21 [INFO] main: GET /api/health ΓåÆ 200 (236ms)
+agent-1  | INFO:     127.0.0.1:40012 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (205ms)
+agent-1  | INFO:     172.18.0.4:40538 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (166ms)
+agent-1  | INFO:     172.18.0.4:40548 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (72ms)
+agent-1  | INFO:     172.18.0.4:51862 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (39ms)
+agent-1  | INFO:     172.18.0.4:51876 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (44ms)
+agent-1  | INFO:     172.18.0.4:51888 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:51890 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (48ms)
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (77ms)
+agent-1  | INFO:     172.18.0.4:51896 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (58ms)
+agent-1  | INFO:     172.18.0.4:51908 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:22 [INFO] main: GET /api/health ΓåÆ 200 (20ms)
+agent-1  | INFO:     172.18.0.4:51924 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:42 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:42 [INFO] main: GET /api/health ΓåÆ 200 (44ms)
+agent-1  | INFO:     127.0.0.1:57652 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:51598 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:41:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:52 [INFO] main: GET /api/health ΓåÆ 200 (47ms)
+agent-1  | 2026-03-11 05:41:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:41:52 [INFO] main: GET /api/health ΓåÆ 200 (65ms)
+agent-1  | INFO:     172.18.0.4:51600 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:42:16 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:42:16 [INFO] main: GET /api/health ΓåÆ 200 (251ms)
+agent-1  | INFO:     127.0.0.1:34370 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:42:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:42:22 [INFO] main: GET /api/health ΓåÆ 200 (193ms)
+agent-1  | INFO:     172.18.0.4:48438 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:42:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:42:37 [INFO] main: GET /api/health ΓåÆ 200 (994ms)
+agent-1  | INFO:     172.18.0.4:36992 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:42:49 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:42:49 [INFO] main: GET /api/health ΓåÆ 200 (91ms)
+agent-1  | INFO:     127.0.0.1:58692 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:42:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:42:52 [INFO] main: GET /api/health ΓåÆ 200 (149ms)
+agent-1  | INFO:     172.18.0.4:42272 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:42:59 [INFO] main: Task submitted: what is total size of our workplace
+agent-1  | 2026-03-11 05:42:59 [INFO] main: POST /api/task ΓåÆ 200 (3200ms)
+agent-1  | INFO:     172.18.0.4:44646 - "POST /api/task HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:00 [INFO] core.planner: Generating plan for task (thinking=False): what is total size of our workplace
+agent-1  | 2026-03-11 05:43:00 [INFO] core.planner: Sending request to LLM (attempt 1)...
+agent-1  | 2026-03-11 05:43:00 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:43:00 [INFO] main: GET /api/health ΓåÆ 200 (856ms)
+agent-1  | INFO:     172.18.0.4:44660 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:43:22 [INFO] main: GET /api/health ΓåÆ 200 (106ms)
+agent-1  | INFO:     127.0.0.1:53254 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:41528 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:22 [INFO] main: GET /api/health ΓåÆ 200 (100ms)
+agent-1  | 2026-03-11 05:43:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:43:23 [INFO] main: GET /api/health ΓåÆ 200 (106ms)
+agent-1  | INFO:     172.18.0.4:41530 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:48 [INFO] main: Task submitted: location of test_native_sandbox.txt
+agent-1  | 2026-03-11 05:43:48 [INFO] main: POST /api/task ΓåÆ 200 (30ms)
+agent-1  | INFO:     172.18.0.4:40792 - "POST /api/task HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:49 [INFO] core.playbook_engine: Playbook matched: 'search_files' (trigger: 'location of', params: {'filename': 'test_native_sandbox.txt', 'path': '/workspace'})
+agent-1  | 2026-03-11 05:43:49 [INFO] core.agent: Playbook match: 'search_files' ΓåÆ 2 steps
+agent-1  | 2026-03-11 05:43:50 [INFO] tools.run_command: Executing command: find /workspace -name 'test_native_sandbox.txt' -type f 2>/dev/null | head -50 (cwd=/workspace, timeout=30s)
+agent-1  | 2026-03-11 05:43:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:43:53 [INFO] main: GET /api/health ΓåÆ 200 (1052ms)
+agent-1  | INFO:     172.18.0.4:40806 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:43:54 [INFO] main: GET /api/health ΓåÆ 200 (67ms)
+agent-1  | INFO:     172.18.0.4:40808 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34166 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:43:56 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:43:56 [INFO] main: GET /api/health ΓåÆ 200 (168ms)
+agent-1  | 2026-03-11 05:44:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:44:23 [INFO] main: GET /api/health ΓåÆ 200 (119ms)
+agent-1  | INFO:     172.18.0.4:48238 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:44:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:44:23 [INFO] main: GET /api/health ΓåÆ 200 (155ms)
+agent-1  | INFO:     172.18.0.4:48244 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:44:24 [ERROR] tools.run_command: Command timed out after 30s: find /workspace -name 'test_native_sandbox.txt' -type f 2>/dev/null | head -50
+agent-1  | 2026-03-11 05:44:24 [ERROR] core.executor: Step 0 (run_command) failed permanently, stopping execution
+agent-1  | 2026-03-11 05:44:24 [INFO] core.executor: Execution complete: 0/2 steps succeeded in 32061ms
+agent-1  | 2026-03-11 05:44:24 [ERROR] core.agent: Task failed: Command timed out after 30 seconds
+agent-1  | 2026-03-11 05:44:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:44:31 [INFO] main: GET /api/health ΓåÆ 200 (1030ms)
+agent-1  | INFO:     127.0.0.1:57216 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:44:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:44:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:44:54 [INFO] main: GET /api/health ΓåÆ 200 (1075ms)
+agent-1  | INFO:     172.18.0.4:44536 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:44:54 [INFO] main: GET /api/health ΓåÆ 200 (658ms)
+agent-1  | INFO:     172.18.0.4:44552 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:45:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:45:07 [INFO] main: GET /api/health ΓåÆ 200 (46ms)
+agent-1  | INFO:     127.0.0.1:48658 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:45:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:45:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:45:24 [INFO] main: GET /api/health ΓåÆ 200 (252ms)
+agent-1  | INFO:     172.18.0.4:52804 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:45:24 [INFO] main: GET /api/health ΓåÆ 200 (450ms)
+agent-1  | INFO:     172.18.0.4:52788 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:45:42 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:45:42 [INFO] main: GET /api/health ΓåÆ 200 (292ms)
+agent-1  | INFO:     127.0.0.1:39182 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:45:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:45:54 [INFO] main: GET /api/health ΓåÆ 200 (451ms)
+agent-1  | INFO:     172.18.0.4:56856 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:45:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:45:55 [INFO] main: GET /api/health ΓåÆ 200 (761ms)
+agent-1  | INFO:     172.18.0.4:56860 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:16 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:46:16 [INFO] main: GET /api/health ΓåÆ 200 (258ms)
+agent-1  | INFO:     127.0.0.1:45858 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:46:24 [INFO] main: GET /api/health ΓåÆ 200 (62ms)
+agent-1  | INFO:     172.18.0.4:58816 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:46:24 [INFO] main: GET /api/health ΓåÆ 200 (106ms)
+agent-1  | INFO:     172.18.0.4:58832 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:49 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:46:49 [INFO] main: GET /api/health ΓåÆ 200 (543ms)
+agent-1  | INFO:     127.0.0.1:47624 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:46:54 [INFO] main: GET /api/health ΓåÆ 200 (471ms)
+agent-1  | INFO:     172.18.0.4:51984 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:51978 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:46:54 [INFO] main: GET /api/health ΓåÆ 200 (1011ms)
+agent-1  | 2026-03-11 05:47:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:47:22 [INFO] main: GET /api/health ΓåÆ 200 (657ms)
+agent-1  | INFO:     172.18.0.4:53378 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:47:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:47:22 [INFO] main: GET /api/health ΓåÆ 200 (80ms)
+agent-1  | INFO:     172.18.0.4:53388 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:47:27 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:47:27 [INFO] main: GET /api/health ΓåÆ 200 (86ms)
+agent-1  | INFO:     127.0.0.1:52126 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:47:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:47:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:47:53 [INFO] main: GET /api/health ΓåÆ 200 (965ms)
+agent-1  | INFO:     172.18.0.4:46644 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:47:53 [INFO] main: GET /api/health ΓåÆ 200 (704ms)
+agent-1  | INFO:     172.18.0.4:46652 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:48:01 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:48:01 [INFO] main: GET /api/health ΓåÆ 200 (210ms)
+agent-1  | INFO:     127.0.0.1:53708 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:48:21 [ERROR] core.planner: LLM read timeout on attempt 1
+agent-1  | 2026-03-11 05:48:21 [INFO] core.planner: Sending request to LLM (attempt 2)...
+agent-1  | 2026-03-11 05:48:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:48:22 [INFO] main: GET /api/health ΓåÆ 200 (141ms)
+agent-1  | INFO:     172.18.0.4:50856 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:48:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:48:22 [INFO] main: GET /api/health ΓåÆ 200 (79ms)
+agent-1  | INFO:     172.18.0.4:50864 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:48:35 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:48:35 [INFO] main: GET /api/health ΓåÆ 200 (404ms)
+agent-1  | INFO:     127.0.0.1:51580 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:48:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:48:54 [INFO] main: GET /api/health ΓåÆ 200 (1821ms)
+agent-1  | INFO:     172.18.0.4:57094 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:49:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:49:08 [INFO] main: GET /api/health ΓåÆ 200 (290ms)
+agent-1  | INFO:     172.18.0.4:46264 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:49:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:49:08 [INFO] main: GET /api/health ΓåÆ 200 (90ms)
+agent-1  | INFO:     127.0.0.1:44904 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:49:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:49:22 [INFO] main: GET /api/health ΓåÆ 200 (226ms)
+agent-1  | INFO:     172.18.0.4:43326 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:49:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:49:41 [INFO] main: GET /api/health ΓåÆ 200 (202ms)
+agent-1  | INFO:     127.0.0.1:57762 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:49:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:49:54 [INFO] main: GET /api/health ΓåÆ 200 (171ms)
+agent-1  | INFO:     172.18.0.4:51292 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:50:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:50:09 [INFO] main: GET /api/health ΓåÆ 200 (1151ms)
+agent-1  | INFO:     172.18.0.4:59422 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:50:14 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:50:14 [INFO] main: GET /api/health ΓåÆ 200 (58ms)
+agent-1  | INFO:     127.0.0.1:36870 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:50:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:50:22 [INFO] main: GET /api/health ΓåÆ 200 (69ms)
+agent-1  | INFO:     172.18.0.4:45658 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:50:47 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:50:47 [INFO] main: GET /api/health ΓåÆ 200 (348ms)
+agent-1  | INFO:     127.0.0.1:34338 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:50:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:50:53 [INFO] main: GET /api/health ΓåÆ 200 (101ms)
+agent-1  | INFO:     172.18.0.4:45770 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:50:57 [INFO] httpx: HTTP Request: POST http://llm:8080/v1/chat/completions "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:50:57 [INFO] core.planner: LLM response received (attempt 2)
+agent-1  | 2026-03-11 05:50:57 [INFO] core.planner: Plan generated successfully: 1 steps (attempt 2)
+agent-1  | 2026-03-11 05:50:58 [INFO] tools.system_info: Collected system information (host_info=True)
+agent-1  | 2026-03-11 05:50:58 [INFO] core.executor: Execution complete: 1/1 steps succeeded in 202ms
+agent-1  | 2026-03-11 05:50:58 [INFO] core.agent: Saved learned playbook: /app/playbooks/learned/auto_74fb9bf6.yaml
+agent-1  | 2026-03-11 05:50:59 [INFO] core.playbook_engine: Loaded 44 playbooks from /app/playbooks
+agent-1  | 2026-03-11 05:50:59 [INFO] core.agent: Task completed (via LLM plan): 1 steps in 202ms
+agent-1  | 2026-03-11 05:51:31 [INFO] main: GET /api/workspace ΓåÆ 200 (14285ms)
+agent-1  | INFO:     172.18.0.4:37108 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:31 [INFO] main: GET /api/health ΓåÆ 200 (15099ms)
+agent-1  | INFO:     172.18.0.4:37106 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:51:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:51:31 [INFO] main: GET /api/health ΓåÆ 200 (389ms)
+agent-1  | INFO:     127.0.0.1:42870 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:31 [INFO] main: GET /api/health ΓåÆ 200 (280ms)
+agent-1  | INFO:     172.18.0.4:39978 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:32 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:51:32 [INFO] main: GET /api/health ΓåÆ 200 (123ms)
+agent-1  | INFO:     172.18.0.4:57236 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:32 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:51:33 [INFO] main: GET /api/health ΓåÆ 200 (151ms)
+agent-1  | INFO:     172.18.0.4:57248 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:51:53 [INFO] main: GET /api/health ΓåÆ 200 (166ms)
+agent-1  | INFO:     172.18.0.4:39600 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:51:58 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:51:58 [INFO] main: GET /api/health ΓåÆ 200 (169ms)
+agent-1  | INFO:     127.0.0.1:56504 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:52:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:52:03 [INFO] main: GET /api/health ΓåÆ 200 (116ms)
+agent-1  | INFO:     172.18.0.4:41468 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:52:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:52:23 [INFO] main: GET /api/health ΓåÆ 200 (433ms)
+agent-1  | INFO:     172.18.0.4:49366 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:52:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:52:31 [INFO] main: GET /api/health ΓåÆ 200 (160ms)
+agent-1  | INFO:     127.0.0.1:41994 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:52:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:52:33 [INFO] main: GET /api/health ΓåÆ 200 (64ms)
+agent-1  | INFO:     172.18.0.4:58484 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:52:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:52:53 [INFO] main: GET /api/health ΓåÆ 200 (80ms)
+agent-1  | INFO:     172.18.0.4:54474 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:53:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:53:04 [INFO] main: GET /api/health ΓåÆ 200 (173ms)
+agent-1  | INFO:     127.0.0.1:54628 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:04 [INFO] main: GET /api/health ΓåÆ 200 (111ms)
+agent-1  | INFO:     172.18.0.4:44054 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:53:23 [INFO] main: GET /api/health ΓåÆ 200 (58ms)
+agent-1  | INFO:     172.18.0.4:33136 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     Shutting down
+agent-1  | INFO:     Waiting for application shutdown.
+agent-1  | 2026-03-11 05:53:26 [INFO] main: Shutting down LocalDev AI Agent
+agent-1  | INFO:     Application shutdown complete.
+agent-1  | INFO:     Finished server process [8]
+agent-1  | INFO:     Stopping reloader process [1]
+agent-1  | INFO:     Will watch for changes in these directories: ['/app']
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | INFO:     Started reloader process [1] using WatchFiles
+agent-1  | INFO:     Started server process [9]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | 2026-03-11 05:53:53 [INFO] main: Starting LocalDev AI Agent...
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered tool: run_command
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered tool: file_ops
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered tool: package_installer
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered tool: project_scaffold
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered tool: doc_generator
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered tool: system_info
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.registry: Registered 6 tools
+agent-1  | 2026-03-11 05:53:53 [INFO] main: Registered 6 tools
+agent-1  | 2026-03-11 05:53:53 [INFO] core.playbook_engine: Loaded 44 playbooks from /app/playbooks
+agent-1  | 2026-03-11 05:53:53 [INFO] core.agent: Playbook engine initialized: 44 playbooks loaded
+agent-1  | 2026-03-11 05:53:53 [INFO] main: Loaded 44 playbooks
+agent-1  | 2026-03-11 05:53:53 [INFO] tools.system_info: Collected system information (host_info=True)
+agent-1  | 2026-03-11 05:53:53 [INFO] main: System context collected
+agent-1  | 2026-03-11 05:53:53 [INFO] main: Workspace ready: /workspace
+agent-1  | INFO:     Application startup complete.
+agent-1  | 2026-03-11 05:53:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:53:54 [INFO] main: GET /api/health ΓåÆ 200 (305ms)
+agent-1  | INFO:     172.18.0.4:45152 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:53:54 [INFO] main: GET /api/health ΓåÆ 200 (118ms)
+agent-1  | INFO:     172.18.0.4:45160 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:57 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:53:57 [INFO] main: GET /api/health ΓåÆ 200 (133ms)
+agent-1  | INFO:     172.18.0.4:45174 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:57 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:45190 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:53:57 [INFO] main: GET /api/health ΓåÆ 200 (55ms)
+agent-1  | 2026-03-11 05:54:12 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:54:12 [INFO] main: GET /api/health ΓåÆ 200 (156ms)
+agent-1  | INFO:     127.0.0.1:47232 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     Shutting down
+agent-1  | INFO:     Waiting for application shutdown.
+agent-1  | 2026-03-11 05:54:19 [INFO] main: Shutting down LocalDev AI Agent
+agent-1  | INFO:     Application shutdown complete.
+agent-1  | INFO:     Finished server process [9]
+agent-1  | INFO:     Stopping reloader process [1]
+agent-1  | INFO:     Will watch for changes in these directories: ['/app']
+agent-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+agent-1  | INFO:     Started reloader process [1] using WatchFiles
+agent-1  | INFO:     Started server process [10]
+agent-1  | INFO:     Waiting for application startup.
+agent-1  | 2026-03-11 05:54:30 [INFO] main: Starting LocalDev AI Agent...
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered tool: run_command
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered tool: file_ops
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered tool: package_installer
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered tool: project_scaffold
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered tool: doc_generator
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered tool: system_info
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.registry: Registered 6 tools
+agent-1  | 2026-03-11 05:54:30 [INFO] main: Registered 6 tools
+agent-1  | 2026-03-11 05:54:30 [INFO] core.playbook_engine: Loaded 44 playbooks from /app/playbooks
+agent-1  | 2026-03-11 05:54:30 [INFO] core.agent: Playbook engine initialized: 44 playbooks loaded
+agent-1  | 2026-03-11 05:54:30 [INFO] main: Loaded 44 playbooks
+agent-1  | 2026-03-11 05:54:30 [INFO] tools.system_info: Collected system information (host_info=True)
+agent-1  | 2026-03-11 05:54:30 [INFO] main: System context collected
+agent-1  | 2026-03-11 05:54:30 [INFO] main: Workspace ready: /workspace
+agent-1  | INFO:     Application startup complete.
+agent-1  | 2026-03-11 05:54:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:54:37 [INFO] main: GET /api/health ΓåÆ 200 (1616ms)
+agent-1  | INFO:     172.18.0.4:47920 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:54:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:54:37 [INFO] main: GET /api/health ΓåÆ 200 (82ms)
+agent-1  | INFO:     172.18.0.4:47930 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:54:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:54:38 [INFO] main: GET /api/health ΓåÆ 200 (85ms)
+agent-1  | INFO:     172.18.0.4:47932 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:54:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:54:38 [INFO] main: GET /api/health ΓåÆ 200 (134ms)
+agent-1  | INFO:     172.18.0.4:47948 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:54:57 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:54:57 [INFO] main: GET /api/health ΓåÆ 200 (258ms)
+agent-1  | INFO:     127.0.0.1:51358 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:55:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:55:08 [INFO] main: GET /api/health ΓåÆ 200 (62ms)
+agent-1  | INFO:     172.18.0.4:56450 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:55:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:56456 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:55:09 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | 2026-03-11 05:55:30 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:55:30 [INFO] main: GET /api/health ΓåÆ 200 (109ms)
+agent-1  | INFO:     127.0.0.1:45600 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:55:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:55:38 [INFO] main: GET /api/health ΓåÆ 200 (101ms)
+agent-1  | INFO:     172.18.0.4:44316 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:55:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:55:39 [INFO] main: GET /api/health ΓåÆ 200 (47ms)
+agent-1  | INFO:     172.18.0.4:44328 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:56:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:56:03 [INFO] main: GET /api/health ΓåÆ 200 (177ms)
+agent-1  | INFO:     127.0.0.1:35010 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:56:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:56:08 [INFO] main: GET /api/health ΓåÆ 200 (88ms)
+agent-1  | INFO:     172.18.0.4:35478 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:56:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:56:09 [INFO] main: GET /api/health ΓåÆ 200 (67ms)
+agent-1  | INFO:     172.18.0.4:35490 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:56:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:56:36 [INFO] main: GET /api/health ΓåÆ 200 (239ms)
+agent-1  | INFO:     127.0.0.1:42128 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:56:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:56:38 [INFO] main: GET /api/health ΓåÆ 200 (194ms)
+agent-1  | INFO:     172.18.0.4:60462 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:56:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:56:40 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:43340 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:09 [INFO] main: Task submitted: what is total size of our workplace
+agent-1  | INFO:     172.18.0.1:40022 - "POST /api/task HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:09 [INFO] main: POST /api/task ΓåÆ 200 (559ms)
+agent-1  | 2026-03-11 05:57:09 [INFO] core.playbook_engine: Playbook matched: 'auto_74fb9bf6' (trigger: '^what\ is\ total\ size\ of\ our\ workplace$', params: {})
+agent-1  | 2026-03-11 05:57:09 [INFO] core.agent: Playbook match: 'auto_74fb9bf6' ΓåÆ 1 steps
+agent-1  | 2026-03-11 05:57:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:57:09 [INFO] tools.system_info: Collected system information (host_info=True)
+agent-1  | 2026-03-11 05:57:09 [INFO] core.executor: Execution complete: 1/1 steps succeeded in 133ms
+agent-1  | 2026-03-11 05:57:09 [INFO] main: GET /api/health ΓåÆ 200 (993ms)
+agent-1  | INFO:     172.18.0.4:34050 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:09 [INFO] core.agent: Task completed (via playbook): 1 steps in 133ms
+agent-1  | 2026-03-11 05:57:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:57:09 [INFO] main: GET /api/health ΓåÆ 200 (223ms)
+agent-1  | INFO:     127.0.0.1:59926 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:57:10 [INFO] main: GET /api/health ΓåÆ 200 (38ms)
+agent-1  | INFO:     172.18.0.4:34064 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:57:37 [INFO] main: GET /api/health ΓåÆ 200 (149ms)
+agent-1  | INFO:     172.18.0.4:33264 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:57:40 [INFO] main: GET /api/health ΓåÆ 200 (69ms)
+agent-1  | INFO:     172.18.0.4:33266 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 05:57:43 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 05:57:43 [INFO] main: GET /api/health ΓåÆ 200 (84ms)
+agent-1  | INFO:     127.0.0.1:47536 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:00 [INFO] main: GET /api/workspace ΓåÆ 200 (112811ms)
+agent-1  | INFO:     172.18.0.4:45296 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:01 [INFO] main: GET /api/health ΓåÆ 200 (113450ms)
+agent-1  | INFO:     172.18.0.4:45294 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (3445ms)
+agent-1  | INFO:     172.18.0.4:54602 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:36792 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (3205ms)
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (2626ms)
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (3119ms)
+agent-1  | INFO:     172.18.0.4:49562 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:57178 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (2088ms)
+agent-1  | INFO:     127.0.0.1:52068 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (2820ms)
+agent-1  | INFO:     172.18.0.4:54304 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (1400ms)
+agent-1  | INFO:     172.18.0.4:42506 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (3058ms)
+agent-1  | INFO:     172.18.0.4:57192 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (831ms)
+agent-1  | INFO:     172.18.0.4:42512 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:57344 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:04 [INFO] main: GET /api/health ΓåÆ 200 (2551ms)
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (2101ms)
+agent-1  | INFO:     172.18.0.4:46410 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (1201ms)
+agent-1  | INFO:     172.18.0.4:46416 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (1130ms)
+agent-1  | INFO:     172.18.0.4:46426 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (586ms)
+agent-1  | INFO:     172.18.0.4:46436 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:46452 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:46454 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (528ms)
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (490ms)
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (438ms)
+agent-1  | INFO:     172.18.0.4:46466 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (204ms)
+agent-1  | INFO:     172.18.0.4:46468 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (216ms)
+agent-1  | INFO:     172.18.0.4:46482 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (75ms)
+agent-1  | INFO:     172.18.0.4:46494 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (91ms)
+agent-1  | INFO:     172.18.0.4:46508 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:07 [INFO] main: GET /api/health ΓåÆ 200 (59ms)
+agent-1  | INFO:     172.18.0.4:46510 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:08 [INFO] main: GET /api/health ΓåÆ 200 (98ms)
+agent-1  | INFO:     172.18.0.4:46516 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:35 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:35 [INFO] main: GET /api/health ΓåÆ 200 (739ms)
+agent-1  | INFO:     172.18.0.4:51950 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:00:39 [INFO] main: GET /api/health ΓåÆ 200 (739ms)
+agent-1  | INFO:     127.0.0.1:35636 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:43614 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:00:52 [INFO] main: GET /api/health ΓåÆ 200 (116ms)
+agent-1  | 2026-03-11 06:01:05 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:01:05 [INFO] main: GET /api/health ΓåÆ 200 (120ms)
+agent-1  | INFO:     172.18.0.4:36158 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:01:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:01:08 [INFO] main: GET /api/health ΓåÆ 200 (210ms)
+agent-1  | INFO:     172.18.0.4:53608 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:01:14 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:01:14 [INFO] main: GET /api/health ΓåÆ 200 (271ms)
+agent-1  | INFO:     127.0.0.1:33938 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:01:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:01:33 [INFO] main: GET /api/health ΓåÆ 200 (260ms)
+agent-1  | INFO:     172.18.0.4:52218 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:01:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:01:41 [INFO] main: GET /api/health ΓåÆ 200 (354ms)
+agent-1  | INFO:     172.18.0.4:39074 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:01:48 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:01:48 [INFO] main: GET /api/health ΓåÆ 200 (159ms)
+agent-1  | INFO:     127.0.0.1:34776 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:02:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:02:03 [INFO] main: GET /api/health ΓåÆ 200 (160ms)
+agent-1  | INFO:     172.18.0.4:34474 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:02:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:34476 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:02:06 [INFO] main: GET /api/health ΓåÆ 200 (185ms)
+agent-1  | 2026-03-11 06:02:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:02:24 [INFO] main: GET /api/health ΓåÆ 200 (258ms)
+agent-1  | INFO:     127.0.0.1:39328 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:02:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:02:33 [INFO] main: GET /api/health ΓåÆ 200 (223ms)
+agent-1  | INFO:     172.18.0.4:38220 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:02:57 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:02:57 [INFO] main: GET /api/health ΓåÆ 200 (378ms)
+agent-1  | INFO:     127.0.0.1:34382 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:03:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:45948 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:03:03 [INFO] main: GET /api/health ΓåÆ 200 (122ms)
+agent-1  | 2026-03-11 06:03:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:03:31 [INFO] main: GET /api/health ΓåÆ 200 (412ms)
+agent-1  | INFO:     127.0.0.1:51384 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:03:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:03:33 [INFO] main: GET /api/health ΓåÆ 200 (136ms)
+agent-1  | INFO:     172.18.0.4:44278 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:03:48 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:03:48 [INFO] main: GET /api/health ΓåÆ 200 (91ms)
+agent-1  | INFO:     172.18.0.4:53750 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:04:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:04:04 [INFO] main: GET /api/health ΓåÆ 200 (329ms)
+agent-1  | INFO:     172.18.0.4:36412 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:04:05 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:04:05 [INFO] main: GET /api/health ΓåÆ 200 (819ms)
+agent-1  | INFO:     127.0.0.1:41198 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:04:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:04:07 [INFO] main: GET /api/health ΓåÆ 200 (66ms)
+agent-1  | INFO:     172.18.0.4:36420 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:04:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:04:34 [INFO] main: GET /api/health ΓåÆ 200 (229ms)
+agent-1  | INFO:     172.18.0.4:36666 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:04:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:04:39 [INFO] main: GET /api/health ΓåÆ 200 (383ms)
+agent-1  | INFO:     127.0.0.1:53370 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:04:44 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:04:44 [INFO] main: GET /api/health ΓåÆ 200 (178ms)
+agent-1  | INFO:     172.18.0.4:58092 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:05:05 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:05:05 [INFO] main: GET /api/health ΓåÆ 200 (1204ms)
+agent-1  | INFO:     172.18.0.4:44960 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:05:14 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:05:14 [INFO] main: GET /api/health ΓåÆ 200 (821ms)
+agent-1  | INFO:     127.0.0.1:33408 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:05:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:05:34 [INFO] main: GET /api/health ΓåÆ 200 (257ms)
+agent-1  | INFO:     172.18.0.4:50576 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:05:49 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:05:49 [INFO] main: GET /api/health ΓåÆ 200 (425ms)
+agent-1  | INFO:     127.0.0.1:39182 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:06:05 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:49212 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:06:05 [INFO] main: GET /api/health ΓåÆ 200 (396ms)
+agent-1  | 2026-03-11 06:06:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:06:24 [INFO] main: GET /api/health ΓåÆ 200 (1574ms)
+agent-1  | INFO:     127.0.0.1:49724 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:06:43 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:06:44 [INFO] main: GET /api/health ΓåÆ 200 (1802ms)
+agent-1  | INFO:     172.18.0.4:58402 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:06:49 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:06:49 [INFO] main: GET /api/health ΓåÆ 200 (2222ms)
+agent-1  | INFO:     172.18.0.4:58412 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:01 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:01 [INFO] main: GET /api/health ΓåÆ 200 (704ms)
+agent-1  | INFO:     127.0.0.1:58368 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:05 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:05 [INFO] main: GET /api/health ΓåÆ 200 (335ms)
+agent-1  | INFO:     172.18.0.4:38140 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:27 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:27 [INFO] main: GET /api/health ΓåÆ 200 (41ms)
+agent-1  | INFO:     172.18.0.4:51734 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:33 [INFO] main: GET /api/health ΓåÆ 200 (49ms)
+agent-1  | INFO:     172.18.0.4:56556 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:37 [INFO] main: GET /api/health ΓåÆ 200 (315ms)
+agent-1  | INFO:     127.0.0.1:53678 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:41 [INFO] main: GET /api/health ΓåÆ 200 (552ms)
+agent-1  | INFO:     172.18.0.4:56568 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:52 [INFO] main: GET /api/workspace ΓåÆ 200 (11438ms)
+agent-1  | INFO:     172.18.0.4:56590 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:52 [INFO] main: GET /api/health ΓåÆ 200 (11507ms)
+agent-1  | INFO:     172.18.0.4:56580 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:53 [INFO] main: GET /api/health ΓåÆ 200 (58ms)
+agent-1  | INFO:     172.18.0.4:55080 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:55 [INFO] main: GET /api/health ΓåÆ 200 (197ms)
+agent-1  | INFO:     172.18.0.4:59084 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:07:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:07:55 [INFO] main: GET /api/health ΓåÆ 200 (88ms)
+agent-1  | INFO:     172.18.0.4:59092 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/workspace ΓåÆ 200 (10842ms)
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/health ΓåÆ 200 (10888ms)
+agent-1  | INFO:     172.18.0.4:59102 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:59094 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/health ΓåÆ 200 (166ms)
+agent-1  | INFO:     172.18.0.4:43684 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/health ΓåÆ 200 (96ms)
+agent-1  | INFO:     127.0.0.1:47464 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/health ΓåÆ 200 (59ms)
+agent-1  | INFO:     172.18.0.4:43698 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/health ΓåÆ 200 (39ms)
+agent-1  | INFO:     172.18.0.4:43700 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:10 [INFO] main: GET /api/health ΓåÆ 200 (99ms)
+agent-1  | INFO:     172.18.0.4:43702 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:11 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:11 [INFO] main: GET /api/health ΓåÆ 200 (99ms)
+agent-1  | INFO:     172.18.0.4:43704 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:23 [INFO] main: GET /api/health ΓåÆ 200 (189ms)
+agent-1  | INFO:     172.18.0.4:47898 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:33 [INFO] main: GET /api/health ΓåÆ 200 (482ms)
+agent-1  | INFO:     172.18.0.4:33980 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:36 [INFO] main: GET /api/health ΓåÆ 200 (440ms)
+agent-1  | INFO:     172.18.0.4:33992 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:37 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | INFO:     172.18.0.4:43230 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:38 [INFO] main: GET /api/health ΓåÆ 200 (55ms)
+agent-1  | INFO:     172.18.0.4:43238 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:43 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:08:43 [INFO] main: GET /api/health ΓåÆ 200 (46ms)
+agent-1  | INFO:     127.0.0.1:42576 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:54 [INFO] main: Task submitted: what is total size of our workplace
+agent-1  | 2026-03-11 06:08:54 [INFO] main: POST /api/task ΓåÆ 200 (171ms)
+agent-1  | INFO:     172.18.0.4:43078 - "POST /api/task HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:08:54 [INFO] core.playbook_engine: Playbook matched: 'auto_74fb9bf6' (trigger: '^what\ is\ total\ size\ of\ our\ workplace$', params: {})
+agent-1  | 2026-03-11 06:08:54 [INFO] core.agent: Playbook match: 'auto_74fb9bf6' ΓåÆ 1 steps
+agent-1  | 2026-03-11 06:08:54 [INFO] tools.system_info: Collected system information (host_info=True)
+agent-1  | 2026-03-11 06:08:54 [INFO] core.executor: Execution complete: 1/1 steps succeeded in 204ms
+agent-1  | 2026-03-11 06:08:54 [INFO] core.agent: Task completed (via playbook): 1 steps in 204ms
+agent-1  | 2026-03-11 06:09:11 [INFO] main: GET /api/workspace ΓåÆ 200 (16317ms)
+agent-1  | INFO:     172.18.0.4:43080 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:11 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:11 [INFO] main: GET /api/health ΓåÆ 200 (142ms)
+agent-1  | INFO:     172.18.0.4:55502 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:11 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:11 [INFO] main: GET /api/health ΓåÆ 200 (73ms)
+agent-1  | INFO:     172.18.0.4:42580 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:12 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:12 [INFO] main: GET /api/health ΓåÆ 200 (124ms)
+agent-1  | INFO:     172.18.0.4:42590 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34276 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:17 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:17 [INFO] main: GET /api/health ΓåÆ 200 (113ms)
+agent-1  | 2026-03-11 06:09:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:33 [INFO] main: GET /api/health ΓåÆ 200 (99ms)
+agent-1  | INFO:     172.18.0.4:44774 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:37 [INFO] main: GET /api/health ΓåÆ 200 (86ms)
+agent-1  | INFO:     172.18.0.4:44784 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:39 [INFO] main: GET /api/health ΓåÆ 200 (196ms)
+agent-1  | INFO:     172.18.0.4:44798 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:09:49 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:09:49 [INFO] main: GET /api/health ΓåÆ 200 (53ms)
+agent-1  | INFO:     127.0.0.1:60090 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:04 [INFO] main: GET /api/health ΓåÆ 200 (430ms)
+agent-1  | INFO:     172.18.0.4:59446 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:59458 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:07 [INFO] main: GET /api/health ΓåÆ 200 (174ms)
+agent-1  | INFO:     172.18.0.4:59470 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:09 [INFO] main: GET /api/health ΓåÆ 200 (95ms)
+agent-1  | 2026-03-11 06:10:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:23 [INFO] main: GET /api/health ΓåÆ 200 (140ms)
+agent-1  | INFO:     127.0.0.1:44134 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:36 [INFO] main: GET /api/health ΓåÆ 200 (1444ms)
+agent-1  | INFO:     172.18.0.4:36110 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:37 [INFO] main: GET /api/health ΓåÆ 200 (113ms)
+agent-1  | INFO:     172.18.0.4:58170 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:39 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:58180 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:10:58 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:10:58 [INFO] main: GET /api/health ΓåÆ 200 (204ms)
+agent-1  | INFO:     127.0.0.1:49992 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:45956 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:11:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:04 [INFO] main: GET /api/health ΓåÆ 200 (209ms)
+agent-1  | 2026-03-11 06:11:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:07 [INFO] main: GET /api/health ΓåÆ 200 (137ms)
+agent-1  | INFO:     172.18.0.4:45960 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:11:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:10 [INFO] main: GET /api/health ΓåÆ 200 (437ms)
+agent-1  | INFO:     172.18.0.4:60916 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:32938 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:11:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:31 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | 2026-03-11 06:11:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:34 [INFO] main: GET /api/health ΓåÆ 200 (65ms)
+agent-1  | INFO:     172.18.0.4:37600 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:11:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:37 [INFO] main: GET /api/health ΓåÆ 200 (76ms)
+agent-1  | INFO:     172.18.0.4:37616 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:11:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:11:39 [INFO] main: GET /api/health ΓåÆ 200 (55ms)
+agent-1  | INFO:     172.18.0.4:37618 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:04 [INFO] main: GET /api/health ΓåÆ 200 (281ms)
+agent-1  | INFO:     172.18.0.4:32790 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:04 [INFO] main: GET /api/health ΓåÆ 200 (162ms)
+agent-1  | INFO:     127.0.0.1:36624 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:07 [INFO] main: GET /api/health ΓåÆ 200 (59ms)
+agent-1  | INFO:     172.18.0.4:32796 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:10 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:32812 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:34 [INFO] main: GET /api/health ΓåÆ 200 (201ms)
+agent-1  | INFO:     172.18.0.4:51956 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:38 [INFO] main: GET /api/health ΓåÆ 200 (340ms)
+agent-1  | 2026-03-11 06:12:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:38 [INFO] main: GET /api/health ΓåÆ 200 (243ms)
+agent-1  | INFO:     127.0.0.1:43748 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:55160 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:55164 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:12:40 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | 2026-03-11 06:12:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:12:52 [INFO] main: GET /api/health ΓåÆ 200 (185ms)
+agent-1  | INFO:     172.18.0.4:32784 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:04 [INFO] main: GET /api/health ΓåÆ 200 (81ms)
+agent-1  | INFO:     172.18.0.4:48028 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:08 [INFO] main: GET /api/health ΓåÆ 200 (395ms)
+agent-1  | INFO:     172.18.0.4:48034 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:10 [INFO] main: GET /api/health ΓåÆ 200 (423ms)
+agent-1  | INFO:     172.18.0.4:56390 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:13 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:13 [INFO] main: GET /api/health ΓåÆ 200 (659ms)
+agent-1  | INFO:     127.0.0.1:38230 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:35 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:35 [INFO] main: GET /api/health ΓåÆ 200 (100ms)
+agent-1  | INFO:     172.18.0.4:45540 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:38 [INFO] main: GET /api/health ΓåÆ 200 (102ms)
+agent-1  | INFO:     172.18.0.4:45546 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:40 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | INFO:     172.18.0.4:57520 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:13:46 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:13:46 [INFO] main: GET /api/health ΓåÆ 200 (75ms)
+agent-1  | INFO:     127.0.0.1:43044 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:02 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:02 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:35348 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:35362 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:08 [INFO] main: GET /api/health ΓåÆ 200 (157ms)
+agent-1  | 2026-03-11 06:14:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:10 [INFO] main: GET /api/health ΓåÆ 200 (55ms)
+agent-1  | INFO:     172.18.0.4:35374 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:19 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:19 [INFO] main: GET /api/health ΓåÆ 200 (65ms)
+agent-1  | INFO:     127.0.0.1:55530 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:32 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:32 [INFO] main: GET /api/health ΓåÆ 200 (66ms)
+agent-1  | INFO:     172.18.0.4:44814 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:36 [INFO] main: GET /api/health ΓåÆ 200 (87ms)
+agent-1  | INFO:     172.18.0.4:44826 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:41 [INFO] main: GET /api/health ΓåÆ 200 (101ms)
+agent-1  | INFO:     172.18.0.4:44830 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:14:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:14:52 [INFO] main: GET /api/health ΓåÆ 200 (177ms)
+agent-1  | INFO:     127.0.0.1:47274 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:03 [INFO] main: GET /api/health ΓåÆ 200 (51ms)
+agent-1  | INFO:     172.18.0.4:34778 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:06 [INFO] main: GET /api/health ΓåÆ 200 (90ms)
+agent-1  | INFO:     172.18.0.4:41378 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:08 [INFO] main: GET /api/health ΓåÆ 200 (53ms)
+agent-1  | INFO:     172.18.0.4:41384 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:25 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:25 [INFO] main: GET /api/health ΓåÆ 200 (90ms)
+agent-1  | INFO:     127.0.0.1:60764 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:33 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:58770 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:36 [INFO] main: GET /api/health ΓåÆ 200 (228ms)
+agent-1  | INFO:     172.18.0.4:58782 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:38 [INFO] main: GET /api/health ΓåÆ 200 (51ms)
+agent-1  | INFO:     172.18.0.4:60528 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:15:58 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:15:58 [INFO] main: GET /api/health ΓåÆ 200 (158ms)
+agent-1  | INFO:     127.0.0.1:50888 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:16:04 [INFO] main: GET /api/health ΓåÆ 200 (61ms)
+agent-1  | INFO:     172.18.0.4:40698 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:16:07 [INFO] main: GET /api/health ΓåÆ 200 (87ms)
+agent-1  | INFO:     172.18.0.4:40708 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:16:09 [INFO] main: GET /api/health ΓåÆ 200 (76ms)
+agent-1  | INFO:     172.18.0.4:40720 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:31 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     127.0.0.1:46700 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:31 [INFO] main: GET /api/health ΓåÆ 200 (415ms)
+agent-1  | 2026-03-11 06:16:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:16:33 [INFO] main: GET /api/health ΓåÆ 200 (65ms)
+agent-1  | INFO:     172.18.0.4:34242 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:16:37 [INFO] main: GET /api/health ΓåÆ 200 (64ms)
+agent-1  | INFO:     172.18.0.4:34244 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:16:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:16:39 [INFO] main: GET /api/health ΓåÆ 200 (51ms)
+agent-1  | INFO:     172.18.0.4:34260 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:03 [INFO] main: GET /api/health ΓåÆ 200 (175ms)
+agent-1  | INFO:     172.18.0.4:44986 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:04 [INFO] main: GET /api/health ΓåÆ 200 (64ms)
+agent-1  | INFO:     127.0.0.1:35916 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:07 [INFO] main: GET /api/health ΓåÆ 200 (229ms)
+agent-1  | INFO:     172.18.0.4:51088 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:09 [INFO] main: GET /api/health ΓåÆ 200 (45ms)
+agent-1  | INFO:     172.18.0.4:51094 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:34 [INFO] main: GET /api/health ΓåÆ 200 (147ms)
+agent-1  | INFO:     172.18.0.4:45880 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:37 [INFO] main: GET /api/health ΓåÆ 200 (79ms)
+agent-1  | INFO:     172.18.0.4:38390 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:37 [INFO] main: GET /api/health ΓåÆ 200 (48ms)
+agent-1  | INFO:     127.0.0.1:58874 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:17:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:17:39 [INFO] main: GET /api/health ΓåÆ 200 (96ms)
+agent-1  | INFO:     172.18.0.4:38394 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:04 [INFO] main: GET /api/health ΓåÆ 200 (422ms)
+agent-1  | INFO:     172.18.0.4:58332 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:08 [INFO] main: GET /api/health ΓåÆ 200 (224ms)
+agent-1  | INFO:     172.18.0.4:58342 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:09 [INFO] main: GET /api/health ΓåÆ 200 (57ms)
+agent-1  | INFO:     172.18.0.4:54458 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:11 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:11 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | INFO:     127.0.0.1:36022 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:34 [INFO] main: GET /api/health ΓåÆ 200 (63ms)
+agent-1  | INFO:     172.18.0.4:52542 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:37 [INFO] main: GET /api/health ΓåÆ 200 (64ms)
+agent-1  | INFO:     172.18.0.4:52548 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:40 [INFO] main: GET /api/health ΓåÆ 200 (169ms)
+agent-1  | INFO:     172.18.0.4:52552 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:18:44 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:18:44 [INFO] main: GET /api/health ΓåÆ 200 (54ms)
+agent-1  | INFO:     127.0.0.1:53078 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:04 [INFO] main: GET /api/health ΓåÆ 200 (50ms)
+agent-1  | INFO:     172.18.0.4:37342 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:07 [INFO] main: GET /api/health ΓåÆ 200 (94ms)
+agent-1  | INFO:     172.18.0.4:37358 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:10 [INFO] main: GET /api/health ΓåÆ 200 (52ms)
+agent-1  | INFO:     172.18.0.4:37372 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:16 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:16 [INFO] main: GET /api/health ΓåÆ 200 (48ms)
+agent-1  | INFO:     127.0.0.1:58982 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:34 [INFO] main: GET /api/health ΓåÆ 200 (136ms)
+agent-1  | INFO:     172.18.0.4:34810 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:38 [INFO] main: GET /api/health ΓåÆ 200 (46ms)
+agent-1  | INFO:     172.18.0.4:43728 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:40 [INFO] main: GET /api/health ΓåÆ 200 (45ms)
+agent-1  | INFO:     172.18.0.4:43742 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:19:49 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:19:49 [INFO] main: GET /api/health ΓåÆ 200 (48ms)
+agent-1  | INFO:     127.0.0.1:58926 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:04 [INFO] main: GET /api/health ΓåÆ 200 (65ms)
+agent-1  | INFO:     172.18.0.4:48484 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:08 [INFO] main: GET /api/health ΓåÆ 200 (57ms)
+agent-1  | INFO:     172.18.0.4:48498 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:10 [INFO] main: GET /api/health ΓåÆ 200 (148ms)
+agent-1  | INFO:     172.18.0.4:40464 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:22 [INFO] main: GET /api/health ΓåÆ 200 (59ms)
+agent-1  | INFO:     127.0.0.1:46244 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:32 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:32 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:51552 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:38 [INFO] main: GET /api/health ΓåÆ 200 (41ms)
+agent-1  | INFO:     172.18.0.4:51564 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:40 [INFO] main: GET /api/health ΓåÆ 200 (41ms)
+agent-1  | INFO:     172.18.0.4:51568 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:20:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:20:55 [INFO] main: GET /api/health ΓåÆ 200 (61ms)
+agent-1  | INFO:     127.0.0.1:44400 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:02 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:02 [INFO] main: GET /api/health ΓåÆ 200 (118ms)
+agent-1  | INFO:     172.18.0.4:53928 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:08 [INFO] main: GET /api/health ΓåÆ 200 (47ms)
+agent-1  | INFO:     172.18.0.4:53930 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:10 [INFO] main: GET /api/health ΓåÆ 200 (60ms)
+agent-1  | INFO:     172.18.0.4:53938 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:28 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:28 [INFO] main: GET /api/health ΓåÆ 200 (72ms)
+agent-1  | INFO:     127.0.0.1:43584 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:33 [INFO] main: GET /api/health ΓåÆ 200 (56ms)
+agent-1  | INFO:     172.18.0.4:39126 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:36 [INFO] main: GET /api/health ΓåÆ 200 (60ms)
+agent-1  | INFO:     172.18.0.4:41896 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:21:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:21:41 [INFO] main: GET /api/health ΓåÆ 200 (85ms)
+agent-1  | INFO:     172.18.0.4:41910 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:01 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:01 [INFO] main: GET /api/health ΓåÆ 200 (88ms)
+agent-1  | INFO:     127.0.0.1:39940 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:03 [INFO] main: GET /api/health ΓåÆ 200 (56ms)
+agent-1  | INFO:     172.18.0.4:59438 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:06 [INFO] main: GET /api/health ΓåÆ 200 (46ms)
+agent-1  | INFO:     172.18.0.4:45148 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:08 [INFO] main: GET /api/health ΓåÆ 200 (73ms)
+agent-1  | INFO:     172.18.0.4:45158 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:33 [INFO] main: GET /api/health ΓåÆ 200 (144ms)
+agent-1  | INFO:     172.18.0.4:56552 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:34 [INFO] main: GET /api/health ΓåÆ 200 (215ms)
+agent-1  | INFO:     127.0.0.1:58392 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:36 [INFO] main: GET /api/health ΓåÆ 200 (73ms)
+agent-1  | INFO:     172.18.0.4:56558 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:22:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:22:39 [INFO] main: GET /api/health ΓåÆ 200 (64ms)
+agent-1  | INFO:     172.18.0.4:32952 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:03 [INFO] main: GET /api/health ΓåÆ 200 (364ms)
+agent-1  | INFO:     172.18.0.4:43964 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:07 [INFO] main: GET /api/health ΓåÆ 200 (159ms)
+agent-1  | INFO:     172.18.0.4:43976 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:08 [INFO] main: GET /api/health ΓåÆ 200 (197ms)
+agent-1  | INFO:     127.0.0.1:45772 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:09 [INFO] main: GET /api/health ΓåÆ 200 (437ms)
+agent-1  | INFO:     172.18.0.4:43986 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:33 [INFO] main: GET /api/health ΓåÆ 200 (81ms)
+agent-1  | INFO:     172.18.0.4:42540 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:37 [INFO] main: GET /api/health ΓåÆ 200 (40ms)
+agent-1  | INFO:     172.18.0.4:42552 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:39 [INFO] main: GET /api/health ΓåÆ 200 (52ms)
+agent-1  | INFO:     172.18.0.4:42556 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:23:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:23:41 [INFO] main: GET /api/health ΓåÆ 200 (66ms)
+agent-1  | INFO:     127.0.0.1:38072 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:03 [INFO] main: GET /api/health ΓåÆ 200 (56ms)
+agent-1  | INFO:     172.18.0.4:39168 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:07 [INFO] main: GET /api/health ΓåÆ 200 (146ms)
+agent-1  | INFO:     172.18.0.4:37068 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:09 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | INFO:     172.18.0.4:37082 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:14 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     127.0.0.1:51138 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:14 [INFO] main: GET /api/health ΓåÆ 200 (57ms)
+agent-1  | 2026-03-11 06:24:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:47542 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:23 [INFO] main: GET /api/health ΓåÆ 200 (79ms)
+agent-1  | 2026-03-11 06:24:50 [INFO] main: GET /api/workspace ΓåÆ 200 (24811ms)
+agent-1  | INFO:     172.18.0.4:47568 - "GET /api/workspace HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:51 [INFO] main: GET /api/health ΓåÆ 200 (25787ms)
+agent-1  | INFO:     172.18.0.4:47558 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:51 [INFO] main: Task submitted: Search the web for the latest Python version and summarize the top three results
+agent-1  | 2026-03-11 06:24:52 [INFO] main: POST /api/task ΓåÆ 200 (1243ms)
+agent-1  | INFO:     172.18.0.4:39626 - "POST /api/task HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:52 [INFO] core.planner: Generating plan for task (thinking=False): Search the web for the latest Python version and summarize the top three results
+agent-1  | 2026-03-11 06:24:52 [INFO] core.planner: Sending request to LLM (attempt 1)...
+agent-1  | 2026-03-11 06:24:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:52 [INFO] main: GET /api/health ΓåÆ 200 (1769ms)
+agent-1  | INFO:     172.18.0.4:39632 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:52 [INFO] main: GET /api/health ΓåÆ 200 (1438ms)
+agent-1  | INFO:     127.0.0.1:40866 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:52 [INFO] main: GET /api/health ΓåÆ 200 (620ms)
+agent-1  | INFO:     172.18.0.4:43604 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:53 [INFO] main: GET /api/health ΓåÆ 200 (183ms)
+agent-1  | INFO:     172.18.0.4:43622 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:53 [INFO] main: GET /api/health ΓåÆ 200 (319ms)
+agent-1  | INFO:     172.18.0.4:43618 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:56 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:56 [INFO] main: GET /api/health ΓåÆ 200 (664ms)
+agent-1  | INFO:     172.18.0.4:43634 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:56 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:56 [INFO] main: GET /api/health ΓåÆ 200 (500ms)
+agent-1  | INFO:     172.18.0.4:43648 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:24:56 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:24:56 [INFO] main: GET /api/health ΓåÆ 200 (56ms)
+agent-1  | INFO:     172.18.0.4:43656 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:04 [INFO] main: GET /api/health ΓåÆ 200 (54ms)
+agent-1  | INFO:     172.18.0.4:48864 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:48870 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:07 [INFO] main: GET /api/health ΓåÆ 200 (112ms)
+agent-1  | 2026-03-11 06:25:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:10 [INFO] main: GET /api/health ΓåÆ 200 (49ms)
+agent-1  | INFO:     172.18.0.4:48880 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:23 [INFO] main: GET /api/health ΓåÆ 200 (124ms)
+agent-1  | INFO:     172.18.0.4:34412 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:28 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:28 [INFO] main: GET /api/health ΓåÆ 200 (609ms)
+agent-1  | INFO:     127.0.0.1:42018 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:34 [INFO] main: GET /api/health ΓåÆ 200 (119ms)
+agent-1  | INFO:     172.18.0.4:53256 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:38 [INFO] main: GET /api/health ΓåÆ 200 (76ms)
+agent-1  | INFO:     172.18.0.4:53262 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:40 [INFO] main: GET /api/health ΓåÆ 200 (60ms)
+agent-1  | INFO:     172.18.0.4:53268 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:25:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:25:53 [INFO] main: GET /api/health ΓåÆ 200 (66ms)
+agent-1  | INFO:     172.18.0.4:44368 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:01 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:01 [INFO] main: GET /api/health ΓåÆ 200 (78ms)
+agent-1  | INFO:     127.0.0.1:40996 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:05 [INFO] main: GET /api/health ΓåÆ 200 (318ms)
+agent-1  | INFO:     172.18.0.4:45014 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:08 [INFO] main: GET /api/health ΓåÆ 200 (54ms)
+agent-1  | INFO:     172.18.0.4:53242 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:10 [INFO] main: GET /api/health ΓåÆ 200 (104ms)
+agent-1  | INFO:     172.18.0.4:53250 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:45440 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:23 [INFO] main: GET /api/health ΓåÆ 200 (117ms)
+agent-1  | 2026-03-11 06:26:35 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:35 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:35 [INFO] main: GET /api/health ΓåÆ 200 (131ms)
+agent-1  | INFO:     172.18.0.4:35576 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:35 [INFO] main: GET /api/health ΓåÆ 200 (169ms)
+agent-1  | INFO:     127.0.0.1:54762 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:38 [INFO] main: GET /api/health ΓåÆ 200 (73ms)
+agent-1  | INFO:     172.18.0.4:52560 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:40 [INFO] main: GET /api/health ΓåÆ 200 (93ms)
+agent-1  | INFO:     172.18.0.4:52562 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:26:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:26:53 [INFO] main: GET /api/health ΓåÆ 200 (93ms)
+agent-1  | INFO:     172.18.0.4:43566 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:02 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:02 [INFO] main: GET /api/health ΓåÆ 200 (115ms)
+agent-1  | INFO:     172.18.0.4:44160 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:08 [INFO] main: GET /api/health ΓåÆ 200 (92ms)
+agent-1  | INFO:     127.0.0.1:60240 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:08 [INFO] main: GET /api/health ΓåÆ 200 (133ms)
+agent-1  | INFO:     172.18.0.4:44170 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:10 [INFO] main: GET /api/health ΓåÆ 200 (115ms)
+agent-1  | INFO:     172.18.0.4:47620 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:23 [INFO] main: GET /api/health ΓåÆ 200 (142ms)
+agent-1  | INFO:     172.18.0.4:51114 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:40554 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:32 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:32 [INFO] main: GET /api/health ΓåÆ 200 (73ms)
+agent-1  | 2026-03-11 06:27:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:38 [INFO] main: GET /api/health ΓåÆ 200 (77ms)
+agent-1  | INFO:     172.18.0.4:40570 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:40576 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:41 [INFO] main: GET /api/health ΓåÆ 200 (69ms)
+agent-1  | 2026-03-11 06:27:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:41 [INFO] main: GET /api/health ΓåÆ 200 (134ms)
+agent-1  | INFO:     127.0.0.1:48590 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:27:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:27:53 [INFO] main: GET /api/health ΓåÆ 200 (58ms)
+agent-1  | INFO:     172.18.0.4:37008 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:03 [INFO] main: GET /api/health ΓåÆ 200 (125ms)
+agent-1  | INFO:     172.18.0.4:51054 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:06 [INFO] main: GET /api/health ΓåÆ 200 (53ms)
+agent-1  | INFO:     172.18.0.4:51064 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:11 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:11 [INFO] main: GET /api/health ΓåÆ 200 (92ms)
+agent-1  | INFO:     172.18.0.4:51072 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:14 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:14 [INFO] main: GET /api/health ΓåÆ 200 (84ms)
+agent-1  | INFO:     127.0.0.1:37050 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:24 [INFO] main: GET /api/health ΓåÆ 200 (235ms)
+agent-1  | INFO:     172.18.0.4:45876 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:60278 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:33 [INFO] main: GET /api/health ΓåÆ 200 (97ms)
+agent-1  | 2026-03-11 06:28:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:36 [INFO] main: GET /api/health ΓåÆ 200 (130ms)
+agent-1  | INFO:     172.18.0.4:59612 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:38 [INFO] main: GET /api/health ΓåÆ 200 (130ms)
+agent-1  | INFO:     172.18.0.4:59626 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:48 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:48 [INFO] main: GET /api/health ΓåÆ 200 (101ms)
+agent-1  | INFO:     127.0.0.1:48862 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:28:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:28:54 [INFO] main: GET /api/health ΓåÆ 200 (92ms)
+agent-1  | INFO:     172.18.0.4:36088 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:03 [INFO] main: GET /api/health ΓåÆ 200 (200ms)
+agent-1  | INFO:     172.18.0.4:35762 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:06 [INFO] main: GET /api/health ΓåÆ 200 (112ms)
+agent-1  | INFO:     172.18.0.4:35764 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:60556 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:09 [INFO] main: GET /api/health ΓåÆ 200 (91ms)
+agent-1  | 2026-03-11 06:29:21 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:21 [INFO] main: GET /api/health ΓåÆ 200 (62ms)
+agent-1  | INFO:     127.0.0.1:36380 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:24 [INFO] main: GET /api/health ΓåÆ 200 (117ms)
+agent-1  | INFO:     172.18.0.4:32786 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:33 [INFO] main: GET /api/health ΓåÆ 200 (141ms)
+agent-1  | INFO:     172.18.0.4:49462 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:49466 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:37 [INFO] main: GET /api/health ΓåÆ 200 (240ms)
+agent-1  | 2026-03-11 06:29:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:39 [INFO] main: GET /api/health ΓåÆ 200 (84ms)
+agent-1  | INFO:     172.18.0.4:49480 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:54 [INFO] main: GET /api/health ΓåÆ 200 (117ms)
+agent-1  | INFO:     172.18.0.4:57940 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:29:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:29:55 [INFO] main: GET /api/health ΓåÆ 200 (117ms)
+agent-1  | INFO:     127.0.0.1:39088 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:03 [INFO] main: GET /api/health ΓåÆ 200 (74ms)
+agent-1  | INFO:     172.18.0.4:39716 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:07 [INFO] main: GET /api/health ΓåÆ 200 (94ms)
+agent-1  | INFO:     172.18.0.4:39730 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:09 [INFO] main: GET /api/health ΓåÆ 200 (156ms)
+agent-1  | INFO:     172.18.0.4:39744 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:17 [ERROR] core.planner: LLM read timeout on attempt 1
+agent-1  | 2026-03-11 06:30:17 [INFO] core.planner: Sending request to LLM (attempt 2)...
+agent-1  | 2026-03-11 06:30:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:24 [INFO] main: GET /api/health ΓåÆ 200 (78ms)
+agent-1  | INFO:     172.18.0.4:60238 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:29 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:29 [INFO] main: GET /api/health ΓåÆ 200 (69ms)
+agent-1  | INFO:     127.0.0.1:53818 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:34 [INFO] main: GET /api/health ΓåÆ 200 (78ms)
+agent-1  | INFO:     172.18.0.4:55372 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:42292 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:37 [INFO] main: GET /api/health ΓåÆ 200 (169ms)
+agent-1  | 2026-03-11 06:30:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:30:39 [INFO] main: GET /api/health ΓåÆ 200 (332ms)
+agent-1  | INFO:     172.18.0.4:42304 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:55908 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:30:55 [INFO] main: GET /api/health ΓåÆ 200 (99ms)
+agent-1  | 2026-03-11 06:31:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:03 [INFO] main: GET /api/health ΓåÆ 200 (84ms)
+agent-1  | INFO:     127.0.0.1:46502 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:04 [INFO] main: GET /api/health ΓåÆ 200 (204ms)
+agent-1  | INFO:     172.18.0.4:56634 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:07 [INFO] main: GET /api/health ΓåÆ 200 (144ms)
+agent-1  | INFO:     172.18.0.4:47278 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:09 [INFO] main: GET /api/health ΓåÆ 200 (111ms)
+agent-1  | INFO:     172.18.0.4:47292 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:22 [INFO] main: GET /api/health ΓåÆ 200 (252ms)
+agent-1  | INFO:     172.18.0.4:43398 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:34 [INFO] main: GET /api/health ΓåÆ 200 (146ms)
+agent-1  | INFO:     172.18.0.4:37526 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:36 [INFO] main: GET /api/health ΓåÆ 200 (61ms)
+agent-1  | INFO:     127.0.0.1:38138 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:37 [INFO] main: GET /api/health ΓåÆ 200 (125ms)
+agent-1  | INFO:     172.18.0.4:37532 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:40 [INFO] main: GET /api/health ΓåÆ 200 (62ms)
+agent-1  | INFO:     172.18.0.4:57278 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:31:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:31:53 [INFO] main: GET /api/health ΓåÆ 200 (131ms)
+agent-1  | INFO:     172.18.0.4:47078 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:04 [INFO] main: GET /api/health ΓåÆ 200 (201ms)
+agent-1  | INFO:     172.18.0.4:52638 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:08 [INFO] main: GET /api/health ΓåÆ 200 (82ms)
+agent-1  | INFO:     172.18.0.4:52642 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:10 [INFO] main: GET /api/health ΓåÆ 200 (60ms)
+agent-1  | INFO:     127.0.0.1:49644 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:10 [INFO] main: GET /api/health ΓåÆ 200 (72ms)
+agent-1  | INFO:     172.18.0.4:52648 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:23 [INFO] main: GET /api/health ΓåÆ 200 (70ms)
+agent-1  | INFO:     172.18.0.4:43788 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:34 [INFO] main: GET /api/health ΓåÆ 200 (62ms)
+agent-1  | INFO:     172.18.0.4:43796 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:38 [INFO] main: GET /api/health ΓåÆ 200 (190ms)
+agent-1  | INFO:     172.18.0.4:38640 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:40 [INFO] main: GET /api/health ΓåÆ 200 (67ms)
+agent-1  | INFO:     172.18.0.4:38648 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:43 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:43 [INFO] main: GET /api/health ΓåÆ 200 (83ms)
+agent-1  | INFO:     127.0.0.1:50946 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:32:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:32:53 [INFO] main: GET /api/health ΓåÆ 200 (93ms)
+agent-1  | INFO:     172.18.0.4:52002 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:05 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:05 [INFO] main: GET /api/health ΓåÆ 200 (201ms)
+agent-1  | INFO:     172.18.0.4:39932 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:08 [INFO] main: GET /api/health ΓåÆ 200 (123ms)
+agent-1  | INFO:     172.18.0.4:37190 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:10 [INFO] main: GET /api/health ΓåÆ 200 (314ms)
+agent-1  | INFO:     172.18.0.4:37192 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:17 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     127.0.0.1:56910 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:17 [INFO] main: GET /api/health ΓåÆ 200 (63ms)
+agent-1  | 2026-03-11 06:33:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:23 [INFO] main: GET /api/health ΓåÆ 200 (77ms)
+agent-1  | INFO:     172.18.0.4:39772 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:32 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:32 [INFO] main: GET /api/health ΓåÆ 200 (116ms)
+agent-1  | INFO:     172.18.0.4:40344 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:40346 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:38 [INFO] main: GET /api/health ΓåÆ 200 (134ms)
+agent-1  | 2026-03-11 06:33:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:41 [INFO] main: GET /api/health ΓåÆ 200 (188ms)
+agent-1  | INFO:     172.18.0.4:42184 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:52 [INFO] main: GET /api/health ΓåÆ 200 (292ms)
+agent-1  | INFO:     127.0.0.1:57130 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:33:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:33:53 [INFO] main: GET /api/health ΓåÆ 200 (54ms)
+agent-1  | INFO:     172.18.0.4:58508 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:02 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:02 [INFO] main: GET /api/health ΓåÆ 200 (84ms)
+agent-1  | INFO:     172.18.0.4:40824 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:08 [INFO] main: GET /api/health ΓåÆ 200 (100ms)
+agent-1  | INFO:     172.18.0.4:40834 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:11 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:11 [INFO] main: GET /api/health ΓåÆ 200 (150ms)
+agent-1  | INFO:     172.18.0.4:40846 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:23 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:23 [INFO] main: GET /api/health ΓåÆ 200 (68ms)
+agent-1  | INFO:     172.18.0.4:50224 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:25 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:25 [INFO] main: GET /api/health ΓåÆ 200 (128ms)
+agent-1  | INFO:     127.0.0.1:58096 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:33 [INFO] main: GET /api/health ΓåÆ 200 (98ms)
+agent-1  | INFO:     172.18.0.4:44458 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:36 [INFO] main: GET /api/health ΓåÆ 200 (79ms)
+agent-1  | INFO:     172.18.0.4:44460 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:41 [INFO] main: GET /api/health ΓåÆ 200 (127ms)
+agent-1  | INFO:     172.18.0.4:44470 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:55 [INFO] main: GET /api/health ΓåÆ 200 (139ms)
+agent-1  | INFO:     172.18.0.4:41152 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:34:59 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:34:59 [INFO] main: GET /api/health ΓåÆ 200 (101ms)
+agent-1  | INFO:     127.0.0.1:39606 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:03 [INFO] main: GET /api/health ΓåÆ 200 (553ms)
+agent-1  | INFO:     172.18.0.4:41160 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:06 [INFO] main: GET /api/health ΓåÆ 200 (80ms)
+agent-1  | INFO:     172.18.0.4:59802 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:08 [INFO] main: GET /api/health ΓåÆ 200 (78ms)
+agent-1  | INFO:     172.18.0.4:59810 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:24 [INFO] main: GET /api/health ΓåÆ 200 (75ms)
+agent-1  | INFO:     172.18.0.4:57806 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:33 [INFO] main: GET /api/health ΓåÆ 200 (94ms)
+agent-1  | INFO:     172.18.0.4:38158 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     127.0.0.1:34020 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:33 [INFO] main: GET /api/health ΓåÆ 200 (153ms)
+agent-1  | 2026-03-11 06:35:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:36 [INFO] main: GET /api/health ΓåÆ 200 (197ms)
+agent-1  | INFO:     172.18.0.4:38160 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:39 [INFO] main: GET /api/health ΓåÆ 200 (41ms)
+agent-1  | INFO:     172.18.0.4:41436 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:35:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:35:54 [INFO] main: GET /api/health ΓåÆ 200 (176ms)
+agent-1  | INFO:     172.18.0.4:38996 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:03 [INFO] main: GET /api/health ΓåÆ 200 (71ms)
+agent-1  | INFO:     172.18.0.4:41850 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     127.0.0.1:33524 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:07 [INFO] main: GET /api/health ΓåÆ 200 (89ms)
+agent-1  | 2026-03-11 06:36:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:08 [INFO] main: GET /api/health ΓåÆ 200 (296ms)
+agent-1  | INFO:     172.18.0.4:41866 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:09 [INFO] main: GET /api/health ΓåÆ 200 (162ms)
+agent-1  | INFO:     172.18.0.4:41874 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:25 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:25 [INFO] main: GET /api/health ΓåÆ 200 (800ms)
+agent-1  | INFO:     172.18.0.4:34766 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:33 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:52074 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:33 [INFO] main: GET /api/health ΓåÆ 200 (41ms)
+agent-1  | 2026-03-11 06:36:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:52080 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:37 [INFO] main: GET /api/health ΓåÆ 200 (58ms)
+agent-1  | 2026-03-11 06:36:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:39 [INFO] main: GET /api/health ΓåÆ 200 (61ms)
+agent-1  | INFO:     172.18.0.4:52086 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:40 [INFO] main: GET /api/health ΓåÆ 200 (46ms)
+agent-1  | INFO:     127.0.0.1:37144 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:36:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:36:54 [INFO] main: GET /api/health ΓåÆ 200 (172ms)
+agent-1  | INFO:     172.18.0.4:41180 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:04 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:04 [INFO] main: GET /api/health ΓåÆ 200 (146ms)
+agent-1  | INFO:     172.18.0.4:41190 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:07 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:07 [INFO] main: GET /api/health ΓåÆ 200 (86ms)
+agent-1  | INFO:     172.18.0.4:55836 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:09 [INFO] main: GET /api/health ΓåÆ 200 (100ms)
+agent-1  | INFO:     172.18.0.4:55838 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:13 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:13 [INFO] main: GET /api/health ΓåÆ 200 (101ms)
+agent-1  | INFO:     127.0.0.1:48478 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:25 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:25 [INFO] main: GET /api/health ΓåÆ 200 (109ms)
+agent-1  | INFO:     172.18.0.4:59354 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:34 [INFO] main: GET /api/health ΓåÆ 200 (104ms)
+agent-1  | INFO:     172.18.0.4:46686 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:37 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:37 [INFO] main: GET /api/health ΓåÆ 200 (158ms)
+agent-1  | INFO:     172.18.0.4:39256 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:39 [INFO] main: GET /api/health ΓåÆ 200 (68ms)
+agent-1  | INFO:     172.18.0.4:39260 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:46 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:37:46 [INFO] main: GET /api/health ΓåÆ 200 (41ms)
+agent-1  | INFO:     127.0.0.1:44862 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:52 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:45618 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:37:52 [INFO] main: GET /api/health ΓåÆ 200 (115ms)
+agent-1  | 2026-03-11 06:38:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:03 [INFO] main: GET /api/health ΓåÆ 200 (145ms)
+agent-1  | INFO:     172.18.0.4:59618 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:06 [INFO] main: GET /api/health ΓåÆ 200 (100ms)
+agent-1  | INFO:     172.18.0.4:59626 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:10 [INFO] main: GET /api/health ΓåÆ 200 (648ms)
+agent-1  | INFO:     172.18.0.4:40064 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:22 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:22 [INFO] main: GET /api/health ΓåÆ 200 (193ms)
+agent-1  | INFO:     127.0.0.1:46724 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:24 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:24 [INFO] main: GET /api/health ΓåÆ 200 (78ms)
+agent-1  | INFO:     172.18.0.4:39398 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:34 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:34 [INFO] main: GET /api/health ΓåÆ 200 (80ms)
+agent-1  | INFO:     172.18.0.4:49314 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:38 [INFO] main: GET /api/health ΓåÆ 200 (195ms)
+agent-1  | INFO:     172.18.0.4:49326 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:40 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:40 [INFO] main: GET /api/health ΓåÆ 200 (141ms)
+agent-1  | INFO:     172.18.0.4:49328 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:53 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:53 [INFO] main: GET /api/health ΓåÆ 200 (226ms)
+agent-1  | INFO:     172.18.0.4:45862 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:38:54 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:38:54 [INFO] main: GET /api/health ΓåÆ 200 (77ms)
+agent-1  | INFO:     127.0.0.1:53846 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:04 [INFO] main: GET /api/health ΓåÆ 200 (151ms)
+agent-1  | INFO:     172.18.0.4:57064 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:06 [INFO] main: GET /api/health ΓåÆ 200 (105ms)
+agent-1  | INFO:     172.18.0.4:57072 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:09 [INFO] main: GET /api/health ΓåÆ 200 (63ms)
+agent-1  | INFO:     172.18.0.4:57078 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:29 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:30 [INFO] main: GET /api/health ΓåÆ 200 (292ms)
+agent-1  | INFO:     127.0.0.1:38514 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | INFO:     172.18.0.4:58806 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:36 [INFO] main: GET /api/health ΓåÆ 200 (611ms)
+agent-1  | 2026-03-11 06:39:38 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:38 [INFO] main: GET /api/health ΓåÆ 200 (118ms)
+agent-1  | INFO:     172.18.0.4:40150 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:41 [INFO] main: GET /api/health ΓåÆ 200 (123ms)
+agent-1  | INFO:     172.18.0.4:40154 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:39:55 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:39:55 [INFO] main: GET /api/health ΓåÆ 200 (200ms)
+agent-1  | INFO:     172.18.0.4:39782 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:03 [INFO] main: GET /api/health ΓåÆ 200 (122ms)
+agent-1  | INFO:     127.0.0.1:51462 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:03 [INFO] main: GET /api/health ΓåÆ 200 (89ms)
+agent-1  | INFO:     172.18.0.4:43276 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:08 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:08 [INFO] main: GET /api/health ΓåÆ 200 (288ms)
+agent-1  | INFO:     172.18.0.4:43286 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:10 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:10 [INFO] main: GET /api/health ΓåÆ 200 (49ms)
+agent-1  | INFO:     172.18.0.4:50634 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:36 [INFO] main: GET /api/health ΓåÆ 200 (1285ms)
+agent-1  | INFO:     172.18.0.4:48872 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:36 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:36 [INFO] main: GET /api/health ΓåÆ 200 (287ms)
+agent-1  | INFO:     172.18.0.4:48880 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:39 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:39 [INFO] main: GET /api/health ΓåÆ 200 (102ms)
+agent-1  | INFO:     127.0.0.1:52826 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:40:41 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:40:41 [INFO] main: GET /api/health ΓåÆ 200 (56ms)
+agent-1  | INFO:     172.18.0.4:48886 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:41:00 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:41:00 [INFO] main: GET /api/health ΓåÆ 200 (576ms)
+agent-1  | INFO:     172.18.0.4:33012 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:41:03 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:41:03 [INFO] main: GET /api/health ΓåÆ 200 (62ms)
+agent-1  | INFO:     172.18.0.4:37370 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:41:06 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | INFO:     172.18.0.4:37378 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:41:06 [INFO] main: GET /api/health ΓåÆ 200 (57ms)
+agent-1  | 2026-03-11 06:41:09 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:41:09 [INFO] main: GET /api/health ΓåÆ 200 (112ms)
+agent-1  | INFO:     172.18.0.4:37386 - "GET /api/health HTTP/1.1" 200 OK
+agent-1  | 2026-03-11 06:41:16 [INFO] httpx: HTTP Request: GET http://llm:8080/health "HTTP/1.1 200 OK"
+agent-1  | 2026-03-11 06:41:16 [INFO] main: GET /api/health ΓåÆ 200 (396ms)
+agent-1  | INFO:     127.0.0.1:60764 - "GET /api/health HTTP/1.1" 200 OK

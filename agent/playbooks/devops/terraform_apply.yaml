@@ -1,0 +1,19 @@
+name: terraform_apply
+description: "Apply Terraform changes (with confirmation)"
+triggers:
+  - "terraform apply"
+  - "tf apply"
+  - "apply infrastructure"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Apply Terraform changes"
+    confirm: true
+    args:
+      command: "terraform apply -auto-approve"
+      working_dir: "{path}"
+  - tool: summarize
+    args:
+      template: "Terraform apply completed"

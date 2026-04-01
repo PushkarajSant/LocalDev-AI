@@ -1,0 +1,19 @@
+name: disk_usage
+description: "Show disk space usage"
+triggers:
+  - "disk space"
+  - "disk usage"
+  - "free space"
+  - "storage"
+  - "how much space"
+params:
+  - name: path
+    default: "/"
+steps:
+  - tool: run_command
+    description: "Show disk usage"
+    args:
+      command: "df -h {path}"
+  - tool: summarize
+    args:
+      template: "Displayed disk usage"

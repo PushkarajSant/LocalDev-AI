@@ -1,0 +1,21 @@
+name: file_size
+description: "Show file or directory size"
+triggers:
+  - "file size"
+  - "folder size"
+  - "directory size"
+  - "disk usage"
+  - "\\bdu\\b"
+  - "how big"
+  - "how large"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Show size of {path}"
+    args:
+      command: "du -sh {path}"
+  - tool: summarize
+    args:
+      template: "Showed size of {path}"

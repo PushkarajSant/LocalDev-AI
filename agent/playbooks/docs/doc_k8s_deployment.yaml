@@ -1,0 +1,69 @@
+name: doc_k8s_deployment
+description: "Create a Kubernetes Deployment manifest"
+triggers:
+  - "create (?:a )?k8s deployment"
+  - "create (?:a )?kubernetes deployment"
+  - "create (?:a )?deployment yaml"
+  - "create (?:a )?deployment manifest"
+  - "generate (?:a )?deployment"
+params:
+  - name: path
+    default: "/workspace"
+  - name: name
+    default: "my-app"
+  - name: image
+    default: "nginx:latest"
+  - name: replicas
+    default: "3"
+steps:
+  - tool: file_ops
+    description: "Create Kubernetes deployment manifest"
+    template_key: deployment
+    args:
+      operation: "create_file"
+      path: "{path}/deployment.yaml"
+  - tool: summarize
+    args:
+      template: "Created Kubernetes deployment manifest for {name}"
+templates:
+  deployment: |
+    apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      name: {name}
+      labels:
+        app: {name}
+    spec:
+      replicas: {replicas}
+      selector:
+        matchLabels:
+          app: {name}
+      template:
+        metadata:
+          labels:
+            app: {name}
+        spec:
+          containers:
+            - name: {name}
+              image: {image}
+              ports:
+                - containerPort: 80
+              resources:
+                requests:
+                  memory: "128Mi"
+                  cpu: "100m"
+                limits:
+                  memory: "256Mi"
+                  cpu: "500m"
+              livenessProbe:
+                httpGet:
+                  path: /health
+                  port: 80
+                initialDelaySeconds: 10
+                periodSeconds: 30
+              readinessProbe:
+                httpGet:
+                  path: /ready
+                  port: 80
+                initialDelaySeconds: 5
+                periodSeconds: 10

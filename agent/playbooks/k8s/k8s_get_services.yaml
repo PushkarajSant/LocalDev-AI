@@ -1,0 +1,20 @@
+name: k8s_get_services
+description: "List Kubernetes services"
+triggers:
+  - "get services"
+  - "list services"
+  - "show services"
+  - "kubectl get svc"
+  - "get svc"
+params:
+  - name: namespace
+    default: "--all-namespaces"
+    pattern: "(?:namespace|ns)\\s+(\\S+)"
+steps:
+  - tool: run_command
+    description: "List services in {namespace}"
+    args:
+      command: "kubectl get svc {namespace} -o wide"
+  - tool: summarize
+    args:
+      template: "Listed Kubernetes services"

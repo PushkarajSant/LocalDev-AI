@@ -1,0 +1,19 @@
+name: pip_audit
+description: "Audit Python dependencies for vulnerabilities"
+triggers:
+  - "pip audit"
+  - "check dependencies"
+  - "python vulnerabilit"
+  - "dependency scan"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Audit Python dependencies"
+    args:
+      command: "pip audit -r requirements.txt"
+      working_dir: "{path}"
+  - tool: summarize
+    args:
+      template: "Python dependency audit completed"

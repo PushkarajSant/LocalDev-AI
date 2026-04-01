@@ -1,0 +1,20 @@
+name: k8s_get_pods
+description: "List Kubernetes pods"
+triggers:
+  - "get pods"
+  - "list pods"
+  - "show pods"
+  - "kubectl get pods"
+  - "running pods"
+params:
+  - name: namespace
+    default: "--all-namespaces"
+    pattern: "(?:namespace|ns)\\s+(\\S+)"
+steps:
+  - tool: run_command
+    description: "List pods in {namespace}"
+    args:
+      command: "kubectl get pods {namespace} -o wide"
+  - tool: summarize
+    args:
+      template: "Listed Kubernetes pods"

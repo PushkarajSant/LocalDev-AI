@@ -1,0 +1,15 @@
+name: process_list
+description: "Show running processes"
+triggers:
+  - "running processes"
+  - "process list"
+  - "\\bps\\b"
+  - "show processes"
+steps:
+  - tool: run_command
+    description: "List running processes"
+    args:
+      command: "ps aux --sort=-%cpu | head -20"
+  - tool: summarize
+    args:
+      template: "Listed top running processes by CPU usage"

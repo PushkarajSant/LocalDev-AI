@@ -1,0 +1,16 @@
+name: system_info
+description: "Show host system information"
+triggers:
+  - "system info"
+  - "show system"
+  - "system information"
+  - "machine info"
+  - "hardware info"
+  - "what system"
+steps:
+  - tool: system_info
+    description: "Collect system information"
+    args: {}
+  - tool: summarize
+    args:
+      template: "Displayed system information"

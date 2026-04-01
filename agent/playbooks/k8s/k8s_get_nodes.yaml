@@ -1,0 +1,16 @@
+name: k8s_get_nodes
+description: "List Kubernetes cluster nodes"
+triggers:
+  - "get nodes"
+  - "list nodes"
+  - "show nodes"
+  - "kubectl get nodes"
+  - "cluster nodes"
+steps:
+  - tool: run_command
+    description: "List cluster nodes"
+    args:
+      command: "kubectl get nodes -o wide"
+  - tool: summarize
+    args:
+      template: "Listed Kubernetes cluster nodes"

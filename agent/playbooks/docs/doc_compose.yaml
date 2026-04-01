@@ -1,0 +1,54 @@
+name: doc_compose
+description: "Create a docker-compose.yml"
+triggers:
+  - "create (?:a )?docker.compose"
+  - "generate (?:a )?docker.compose"
+  - "create (?:a )?compose"
+  - "make (?:a )?compose"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: file_ops
+    description: "Create docker-compose.yml"
+    template_key: compose
+    args:
+      operation: "create_file"
+      path: "{path}/docker-compose.yml"
+  - tool: summarize
+    args:
+      template: "Created docker-compose.yml in {path}"
+templates:
+  compose: |
+    services:
+      app:
+        build:
+          context: .
+          dockerfile: Dockerfile
+        ports:
+          - "8000:8000"
+        environment:
+          - NODE_ENV=production
+        volumes:
+          - ./data:/app/data
+        restart: unless-stopped
+        healthcheck:
+          test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+          interval: 30s
+          timeout: 5s
+          retries: 3
+
+      db:
+        image: postgres:16-alpine
+        environment:
+          POSTGRES_DB: app
+          POSTGRES_USER: admin
+          POSTGRES_PASSWORD: changeme
+        volumes:
+          - db_data:/var/lib/postgresql/data
+        ports:
+          - "5432:5432"
+        restart: unless-stopped
+
+    volumes:
+      db_data:

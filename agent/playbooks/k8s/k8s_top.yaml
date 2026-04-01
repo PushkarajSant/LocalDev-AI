@@ -1,0 +1,21 @@
+name: k8s_top
+description: "Show resource usage (CPU/memory) for pods or nodes"
+triggers:
+  - "top pods"
+  - "top nodes"
+  - "resource usage"
+  - "kubectl top"
+  - "cpu usage"
+  - "memory usage"
+steps:
+  - tool: run_command
+    description: "Show resource usage for nodes"
+    args:
+      command: "kubectl top nodes"
+  - tool: run_command
+    description: "Show resource usage for pods"
+    args:
+      command: "kubectl top pods --all-namespaces"
+  - tool: summarize
+    args:
+      template: "Showed cluster resource usage (CPU/memory)"

@@ -1,0 +1,74 @@
+name: doc_terraform
+description: "Create Terraform project files"
+triggers:
+  - "create (?:a )?terraform"
+  - "generate (?:a )?terraform"
+  - "terraform template"
+  - "terraform files"
+  - "create (?:a )?tf file"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: file_ops
+    description: "Create main.tf"
+    template_key: main_tf
+    args:
+      operation: "create_file"
+      path: "{path}/main.tf"
+  - tool: file_ops
+    description: "Create variables.tf"
+    template_key: variables_tf
+    args:
+      operation: "create_file"
+      path: "{path}/variables.tf"
+  - tool: file_ops
+    description: "Create outputs.tf"
+    template_key: outputs_tf
+    args:
+      operation: "create_file"
+      path: "{path}/outputs.tf"
+  - tool: summarize
+    args:
+      template: "Created Terraform project files in {path}"
+templates:
+  main_tf: |
+    terraform {
+      required_version = ">= 1.0"
+      required_providers {
+        aws = {
+          source  = "hashicorp/aws"
+          version = "~> 5.0"
+        }
+      }
+    }
+
+    provider "aws" {
+      region = var.aws_region
+    }
+
+    # Add your resources here
+  variables_tf: |
+    variable "aws_region" {
+      description = "AWS region"
+      type        = string
+      default     = "us-east-1"
+    }
+
+    variable "environment" {
+      description = "Deployment environment"
+      type        = string
+      default     = "dev"
+    }
+
+    variable "project_name" {
+      description = "Project name for resource tagging"
+      type        = string
+      default     = "my-project"
+    }
+  outputs_tf: |
+    # Add your outputs here
+    # output "instance_id" {
+    #   description = "EC2 instance ID"
+    #   value       = aws_instance.main.id
+    # }

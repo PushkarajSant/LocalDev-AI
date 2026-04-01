@@ -1,0 +1,51 @@
+name: doc_dockerfile
+description: "Create a production-ready Dockerfile"
+triggers:
+  - "create (?:a )?dockerfile"
+  - "generate (?:a )?dockerfile"
+  - "make (?:a )?dockerfile"
+  - "write (?:a )?dockerfile"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: file_ops
+    description: "Create Dockerfile"
+    template_key: dockerfile
+    args:
+      operation: "create_file"
+      path: "{path}/Dockerfile"
+  - tool: summarize
+    args:
+      template: "Created Dockerfile in {path}"
+templates:
+  dockerfile: |
+    # ── Build Stage ──
+    FROM python:3.12-slim AS builder
+
+    WORKDIR /app
+
+    COPY requirements.txt .
+    RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
+
+    # ── Runtime Stage ──
+    FROM python:3.12-slim
+
+    WORKDIR /app
+
+    # Copy installed packages from builder
+    COPY --from=builder /install /usr/local
+
+    # Copy application code
+    COPY . .
+
+    # Create non-root user
+    RUN groupadd -r appuser && useradd -r -g appuser appuser
+    USER appuser
+
+    EXPOSE 8000
+
+    HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
+        CMD curl -f http://localhost:8000/health || exit 1
+
+    CMD ["python", "main.py"]

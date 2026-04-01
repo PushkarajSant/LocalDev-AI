@@ -1,0 +1,30 @@
+name: list_files
+description: "List files and directories"
+triggers:
+  - "list files"
+  - "show files"
+  - "list directory"
+  - "show directory"
+  - "list folders"
+  - "show folders"
+  - "\\bls\\b"
+  - "\\bdir\\b"
+  - "what(?:'s| is) in"
+  - "contents of"
+  - "my host"
+  - "host directory"
+  - "my download"
+  - "my document"
+  - "my desktop"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: file_ops
+    description: "List contents of {path}"
+    args:
+      operation: "list_directory"
+      path: "{path}"
+  - tool: summarize
+    args:
+      template: "Listed contents of {path}"

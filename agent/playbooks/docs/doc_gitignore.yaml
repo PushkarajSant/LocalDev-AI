@@ -1,0 +1,63 @@
+name: doc_gitignore
+description: "Create a .gitignore file"
+triggers:
+  - "create (?:a )?gitignore"
+  - "create (?:a )?\\.gitignore"
+  - "generate (?:a )?gitignore"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: file_ops
+    description: "Create .gitignore"
+    template_key: gitignore
+    args:
+      operation: "create_file"
+      path: "{path}/.gitignore"
+  - tool: summarize
+    args:
+      template: "Created .gitignore in {path}"
+templates:
+  gitignore: |
+    # Python
+    __pycache__/
+    *.py[cod]
+    *.egg-info/
+    dist/
+    build/
+    .venv/
+    venv/
+
+    # Node.js
+    node_modules/
+    npm-debug.log*
+    .next/
+
+    # IDE
+    .vscode/
+    .idea/
+    *.swp
+    *.swo
+
+    # Environment
+    .env
+    .env.local
+    .env.*.local
+
+    # OS
+    .DS_Store
+    Thumbs.db
+
+    # Docker
+    docker-compose.override.yml
+
+    # Terraform
+    .terraform/
+    *.tfstate
+    *.tfstate.backup
+    *.tfvars
+
+    # Coverage
+    htmlcov/
+    .coverage
+    coverage.xml

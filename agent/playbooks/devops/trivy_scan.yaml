@@ -1,0 +1,19 @@
+name: trivy_scan
+description: "Scan a Docker image for vulnerabilities using Trivy"
+triggers:
+  - "trivy"
+  - "scan image"
+  - "vulnerability scan"
+  - "security scan"
+  - "scan (?:for )?vulnerabilit"
+params:
+  - name: image
+    default: ""
+steps:
+  - tool: run_command
+    description: "Scan {image} with Trivy"
+    args:
+      command: "trivy image {image} --severity HIGH,CRITICAL --format table"
+  - tool: summarize
+    args:
+      template: "Trivy vulnerability scan completed for {image}"

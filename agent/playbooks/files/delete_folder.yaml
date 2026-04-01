@@ -1,0 +1,20 @@
+name: delete_folder
+description: "Delete a folder/directory (with confirmation)"
+triggers:
+  - "delete.*(?:folder|directory|dir)"
+  - "remove.*(?:folder|directory|dir)"
+  - "rm -r"
+params:
+  - name: path
+    default: ""
+    pattern: "(?:delete|remove|rm)\\s+(.*)(?:\\s+(?:folder|directory|dir))?"
+steps:
+  - tool: file_ops
+    description: "Delete folder {path}"
+    confirm: true
+    args:
+      operation: "delete_directory"
+      path: "{path}"
+  - tool: summarize
+    args:
+      template: "Deleted folder {path}"

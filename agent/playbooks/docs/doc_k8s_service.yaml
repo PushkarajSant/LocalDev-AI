@@ -1,0 +1,41 @@
+name: doc_k8s_service
+description: "Create a Kubernetes Service manifest"
+triggers:
+  - "create (?:a )?k8s service"
+  - "create (?:a )?kubernetes service"
+  - "create (?:a )?service yaml"
+  - "create (?:a )?service manifest"
+params:
+  - name: path
+    default: "/workspace"
+  - name: name
+    default: "my-app"
+  - name: port
+    default: "80"
+steps:
+  - tool: file_ops
+    description: "Create Kubernetes service manifest"
+    template_key: service
+    args:
+      operation: "create_file"
+      path: "{path}/service.yaml"
+  - tool: summarize
+    args:
+      template: "Created Kubernetes service manifest for {name}"
+templates:
+  service: |
+    apiVersion: v1
+    kind: Service
+    metadata:
+      name: {name}
+      labels:
+        app: {name}
+    spec:
+      type: ClusterIP
+      selector:
+        app: {name}
+      ports:
+        - protocol: TCP
+          port: {port}
+          targetPort: {port}
+          name: http

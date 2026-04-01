@@ -1,0 +1,32 @@
+name: k8s_troubleshoot
+description: "Diagnose common Kubernetes pod issues (CrashLoopBackOff, ImagePullBackOff, Pending)"
+triggers:
+  - "crashloopbackoff"
+  - "imagepullbackoff"
+  - "pod not running"
+  - "pod not ready"
+  - "troubleshoot pod"
+  - "debug pod"
+  - "why is pod"
+  - "pod failing"
+  - "pod error"
+  - "pod stuck"
+params:
+  - name: pod
+    default: ""
+steps:
+  - tool: run_command
+    description: "Get pod status"
+    args:
+      command: "kubectl get pods --all-namespaces --field-selector=status.phase!=Running"
+  - tool: run_command
+    description: "Get recent events for errors"
+    args:
+      command: "kubectl get events --all-namespaces --sort-by=.metadata.creationTimestamp --field-selector=type=Warning"
+  - tool: run_command
+    description: "Describe failing pods"
+    args:
+      command: "kubectl describe pods --all-namespaces --field-selector=status.phase!=Running"
+  - tool: summarize
+    args:
+      template: "Kubernetes troubleshooting diagnostics completed"

@@ -1,0 +1,20 @@
+name: k8s_get_deployments
+description: "List Kubernetes deployments"
+triggers:
+  - "get deployments"
+  - "list deployments"
+  - "show deployments"
+  - "kubectl get deploy"
+  - "get deploy"
+params:
+  - name: namespace
+    default: "--all-namespaces"
+    pattern: "(?:namespace|ns)\\s+(\\S+)"
+steps:
+  - tool: run_command
+    description: "List deployments in {namespace}"
+    args:
+      command: "kubectl get deployments {namespace} -o wide"
+  - tool: summarize
+    args:
+      template: "Listed Kubernetes deployments"

@@ -1,0 +1,19 @@
+name: k8s_apply
+description: "Apply a Kubernetes manifest"
+triggers:
+  - "kubectl apply"
+  - "apply manifest"
+  - "apply yaml"
+  - "apply -f"
+params:
+  - name: file
+    default: ""
+    pattern: "-f\\s+(\\S+)"
+steps:
+  - tool: run_command
+    description: "Apply manifest {file}"
+    args:
+      command: "kubectl apply -f {file}"
+  - tool: summarize
+    args:
+      template: "Applied Kubernetes manifest {file}"

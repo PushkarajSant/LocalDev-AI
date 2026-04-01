@@ -1,0 +1,19 @@
+name: k8s_logs
+description: "View pod logs"
+triggers:
+  - "pod logs"
+  - "show logs"
+  - "kubectl logs"
+  - "view logs"
+  - "container logs"
+params:
+  - name: pod
+    default: ""
+steps:
+  - tool: run_command
+    description: "View logs for pod {pod}"
+    args:
+      command: "kubectl logs {pod} --tail=100"
+  - tool: summarize
+    args:
+      template: "Showed logs for pod {pod}"

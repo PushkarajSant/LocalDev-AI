@@ -1,0 +1,200 @@
+[
+    {
+        "id": "task_001",
+        "prompt": "Install Python 3 and create a hello world script",
+        "expected_tools": [
+            "system_info",
+            "package_installer",
+            "file_ops"
+        ],
+        "expected_file_created": "hello.py",
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_002",
+        "prompt": "Show me the system information",
+        "expected_tools": [
+            "system_info"
+        ],
+        "expected_file_created": null,
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_003",
+        "prompt": "Create a file called notes.txt with the text 'Hello World'",
+        "expected_tools": [
+            "file_ops"
+        ],
+        "expected_file_created": "notes.txt",
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_004",
+        "prompt": "List all files in the workspace",
+        "expected_tools": [
+            "file_ops"
+        ],
+        "expected_file_created": null,
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_005",
+        "prompt": "Install flask and create a basic Flask web app",
+        "expected_tools": [
+            "package_installer",
+            "file_ops"
+        ],
+        "expected_file_created": "app.py",
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_006",
+        "prompt": "Create a Python FastAPI project called my-api",
+        "expected_tools": [
+            "project_scaffold"
+        ],
+        "expected_file_created": "my-api/main.py",
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_007",
+        "prompt": "Check which programming languages are installed on this system",
+        "expected_tools": [
+            "system_info"
+        ],
+        "expected_file_created": null,
+        "difficulty": "simple"
+    },
+    {
+        "id": "task_008",
+        "prompt": "Install numpy and pandas via pip, then create a data analysis script",
+        "expected_tools": [
+            "package_installer",
+            "file_ops"
+        ],
+        "expected_file_created": "analysis.py",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_009",
+        "prompt": "Create a Node.js Express project called todo-api with basic CRUD endpoints",
+        "expected_tools": [
+            "project_scaffold"
+        ],
+        "expected_file_created": "todo-api/index.js",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_010",
+        "prompt": "Generate documentation for the project in the workspace",
+        "expected_tools": [
+            "doc_generator"
+        ],
+        "expected_file_created": "README.md",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_011",
+        "prompt": "Create a Terraform project for AWS with S3 bucket and EC2 instance",
+        "expected_tools": [
+            "project_scaffold"
+        ],
+        "expected_file_created": "main.tf",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_012",
+        "prompt": "Create a Python CLI tool that converts CSV to JSON, with argparse",
+        "expected_tools": [
+            "file_ops"
+        ],
+        "expected_file_created": "csv_to_json.py",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_013",
+        "prompt": "Set up a Python project with FastAPI, install dependencies, and run the tests",
+        "expected_tools": [
+            "project_scaffold",
+            "package_installer",
+            "run_command"
+        ],
+        "expected_file_created": "main.py",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_014",
+        "prompt": "Install Docker and create a docker-compose.yml for a Node.js app with MongoDB",
+        "expected_tools": [
+            "system_info",
+            "file_ops"
+        ],
+        "expected_file_created": "docker-compose.yml",
+        "difficulty": "medium"
+    },
+    {
+        "id": "task_015",
+        "prompt": "Set up a complete Python development environment with FastAPI, install dependencies, create a sample app, write tests, and generate documentation",
+        "expected_tools": [
+            "project_scaffold",
+            "package_installer",
+            "run_command",
+            "doc_generator"
+        ],
+        "expected_file_created": "main.py",
+        "difficulty": "complex"
+    },
+    {
+        "id": "task_016",
+        "prompt": "Scaffold a Terraform project for AWS, customize it to add an RDS PostgreSQL instance, and generate documentation",
+        "expected_tools": [
+            "project_scaffold",
+            "file_ops",
+            "doc_generator"
+        ],
+        "expected_file_created": "main.tf",
+        "difficulty": "complex"
+    },
+    {
+        "id": "task_017",
+        "prompt": "Create a microservices project with two services: a Python API and a Node.js frontend, each with their own Dockerfile and a shared docker-compose.yml",
+        "expected_tools": [
+            "file_ops",
+            "project_scaffold"
+        ],
+        "expected_file_created": "docker-compose.yml",
+        "difficulty": "complex"
+    },
+    {
+        "id": "task_018",
+        "prompt": "Set up a CI/CD pipeline configuration for GitHub Actions that builds a Python app, runs tests, and deploys to Docker Hub",
+        "expected_tools": [
+            "file_ops"
+        ],
+        "expected_file_created": ".github/workflows/ci.yml",
+        "difficulty": "complex"
+    },
+    {
+        "id": "task_019",
+        "prompt": "Create a full-stack application with a FastAPI backend and React frontend, including Dockerfiles for both, a docker-compose.yml, and README documentation",
+        "expected_tools": [
+            "project_scaffold",
+            "file_ops",
+            "doc_generator"
+        ],
+        "expected_file_created": "docker-compose.yml",
+        "difficulty": "complex"
+    },
+    {
+        "id": "task_020",
+        "prompt": "Audit the current system: check installed runtimes, available disk space, create a system report file, install any missing Python packages from a requirements.txt, and generate project documentation",
+        "expected_tools": [
+            "system_info",
+            "file_ops",
+            "package_installer",
+            "doc_generator"
+        ],
+        "expected_file_created": "system_report.md",
+        "difficulty": "complex"
+    }
+]

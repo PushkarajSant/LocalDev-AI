@@ -1,0 +1,18 @@
+name: docker_build
+description: "Build a Docker image"
+triggers:
+  - "docker build"
+  - "build (?:a )?(?:docker )?image"
+params:
+  - name: image
+    default: "my-app:latest"
+  - name: path
+    default: "."
+steps:
+  - tool: run_command
+    description: "Build Docker image {image}"
+    args:
+      command: "docker build -t {image} {path}"
+  - tool: summarize
+    args:
+      template: "Built Docker image {image}"

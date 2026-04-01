@@ -1,0 +1,74 @@
+services:
+  # ─────────────────────────────────────────────
+  # LLM Service — Qwen3-1.7B via llama.cpp server
+  # ─────────────────────────────────────────────
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    volumes:
+      - ./models:/models:ro
+    ports:
+      - "8080" # Internal only — not mapped to host
+    command: >
+      -m /models/Qwen3-0.6B-Q8_0.gguf --jinja -c 4096 -n 512 --threads 4 --threads-batch 4 -b 512 --mlock --keep -1 -fa auto --cache-type-k q8_0 --cache-type-v q8_0 --temp 0.1 --top-k 20 --top-p 0.95 --host 0.0.0.0 --port 8080
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:8080/health" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+    deploy:
+      resources:
+        limits:
+          memory: 1536m
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────
+  # Agent Service — Python FastAPI backend
+  # ─────────────────────────────────────────────
+  agent:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    depends_on:
+      llm:
+        condition: service_healthy
+    environment:
+      - LLM_BASE_URL=http://llm:8080
+      - LLM_MODEL=Qwen3-0.6B-Q8_0
+      - LLM_TIMEOUT=60
+      - MAX_TOOL_STEPS=10
+      - COMMAND_TIMEOUT=30
+      - ALLOWED_INSTALL_MANAGERS=pip,apt-get,brew,npm
+      - WORKSPACE_DIR=/workspace
+      - ENABLE_COMMAND_BLOCKLIST=true
+      - SANDBOX_WORKSPACE=true
+    volumes:
+      - F:\:/workspace
+    ports:
+      - "8000:8000"
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+    restart: unless-stopped
+
+  # ─────────────────────────────────────────────
+  # UI Service — React frontend via Nginx
+  # ─────────────────────────────────────────────
+  ui:
+    build:
+      context: ./ui
+      dockerfile: Dockerfile
+    depends_on:
+      - agent
+    ports:
+      - "3000:80"
+    deploy:
+      resources:
+        limits:
+          memory: 256m
+    restart: unless-stopped

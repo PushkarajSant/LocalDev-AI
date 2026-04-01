@@ -1,0 +1,17 @@
+name: terraform_init
+description: "Initialize a Terraform working directory"
+triggers:
+  - "terraform init"
+  - "initialize terraform"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Initialize Terraform"
+    args:
+      command: "terraform init"
+      working_dir: "{path}"
+  - tool: summarize
+    args:
+      template: "Terraform initialized in {path}"

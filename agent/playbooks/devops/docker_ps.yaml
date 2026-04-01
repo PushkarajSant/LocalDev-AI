@@ -1,0 +1,15 @@
+name: docker_ps
+description: "List running Docker containers"
+triggers:
+  - "docker ps"
+  - "running containers"
+  - "list containers"
+  - "show containers"
+steps:
+  - tool: run_command
+    description: "List running containers"
+    args:
+      command: "docker ps --format 'table {{.ID}}\\t{{.Names}}\\t{{.Image}}\\t{{.Status}}\\t{{.Ports}}'"
+  - tool: summarize
+    args:
+      template: "Listed running Docker containers"

@@ -1,0 +1,32 @@
+{
+  "hostname": "Pushkaraj",
+  "os": {
+    "name": "Microsoft Windows 11 Home Single Language",
+    "version": "10.0.26200",
+    "build": "26200",
+    "arch": "AMD64"
+  },
+  "cpu": {
+    "name": "11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz",
+    "cores": 8,
+    "logical_processors": "8"
+  },
+  "memory": {
+    "total_mb": 7975,
+    "available_mb": 1290
+  },
+  "disk": {
+    "drive": "F:",
+    "total_gb": 390.6,
+    "used_gb": 90.7,
+    "free_gb": 299.9
+  },
+  "runtimes": {
+    "Python": "Python 3.14.3",
+    "Node.js": "v24.14.0",
+    "Java": "java version \"1.8.0_431\"",
+    "Go": null,
+    "Docker": "Docker version 28.4.0, build d8eb465"
+  },
+  "collected_at": "2026-03-10 21:08:34"
+}

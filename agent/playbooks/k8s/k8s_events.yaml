@@ -1,0 +1,20 @@
+name: k8s_events
+description: "Show Kubernetes cluster events"
+triggers:
+  - "get events"
+  - "show events"
+  - "kubectl events"
+  - "cluster events"
+  - "recent events"
+params:
+  - name: namespace
+    default: "--all-namespaces"
+    pattern: "(?:namespace|ns)\\s+(\\S+)"
+steps:
+  - tool: run_command
+    description: "Show cluster events"
+    args:
+      command: "kubectl get events {namespace} --sort-by=.metadata.creationTimestamp"
+  - tool: summarize
+    args:
+      template: "Listed Kubernetes cluster events"

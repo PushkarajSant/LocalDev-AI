@@ -1,0 +1,23 @@
+name: git_status
+description: "Show git repository status"
+triggers:
+  - "git status"
+  - "repo status"
+  - "repository status"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Git status"
+    args:
+      command: "git status"
+      working_dir: "{path}"
+  - tool: run_command
+    description: "Recent commits"
+    args:
+      command: "git log --oneline -10"
+      working_dir: "{path}"
+  - tool: summarize
+    args:
+      template: "Showed git status and recent commits"

@@ -1,0 +1,22 @@
+name: helm_operations
+description: "Helm chart operations (install, upgrade, list, uninstall)"
+triggers:
+  - "helm install"
+  - "helm upgrade"
+  - "helm list"
+  - "helm uninstall"
+  - "helm delete"
+  - "install chart"
+  - "list releases"
+  - "helm releases"
+params:
+  - name: name
+    default: ""
+steps:
+  - tool: run_command
+    description: "Helm list releases"
+    args:
+      command: "helm list --all-namespaces"
+  - tool: summarize
+    args:
+      template: "Listed Helm releases"

@@ -1,0 +1,19 @@
+name: k8s_namespace
+description: "Manage Kubernetes namespaces"
+triggers:
+  - "create namespace"
+  - "list namespaces"
+  - "get namespaces"
+  - "kubectl create ns"
+  - "kubectl get ns"
+params:
+  - name: name
+    default: ""
+steps:
+  - tool: run_command
+    description: "Namespace operation for {name}"
+    args:
+      command: "kubectl get namespaces"
+  - tool: summarize
+    args:
+      template: "Listed Kubernetes namespaces"

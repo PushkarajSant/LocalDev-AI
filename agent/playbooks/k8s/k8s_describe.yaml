@@ -1,0 +1,19 @@
+name: k8s_describe
+description: "Describe a Kubernetes resource"
+triggers:
+  - "describe pod"
+  - "describe deployment"
+  - "describe service"
+  - "describe node"
+  - "kubectl describe"
+params:
+  - name: name
+    default: ""
+steps:
+  - tool: run_command
+    description: "Describe resource {name}"
+    args:
+      command: "kubectl describe {name}"
+  - tool: summarize
+    args:
+      template: "Described Kubernetes resource {name}"

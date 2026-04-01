@@ -1,0 +1,25 @@
+name: create_file
+description: "Create a new file with content"
+triggers:
+  - "create.*file"
+  - "new.*file"
+  - "make.*file"
+  - "write.*file"
+  - "touch"
+params:
+  - name: filename
+    default: "new_file.txt"
+  - name: path
+    default: "/workspace"
+  - name: content
+    default: ""
+steps:
+  - tool: file_ops
+    description: "Create file {filename}"
+    args:
+      operation: "create_file"
+      path: "{path}/{filename}"
+      content: "{content}"
+  - tool: summarize
+    args:
+      template: "Created file {filename}"

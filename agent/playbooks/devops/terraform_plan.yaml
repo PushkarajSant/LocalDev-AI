@@ -1,0 +1,18 @@
+name: terraform_plan
+description: "Run Terraform plan"
+triggers:
+  - "terraform plan"
+  - "tf plan"
+  - "plan infrastructure"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Run Terraform plan"
+    args:
+      command: "terraform plan"
+      working_dir: "{path}"
+  - tool: summarize
+    args:
+      template: "Terraform plan completed"

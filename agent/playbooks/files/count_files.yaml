@@ -1,0 +1,23 @@
+name: count_files
+description: "Count files in a directory"
+triggers:
+  - "count files"
+  - "how many files"
+  - "number of files"
+  - "total files"
+  - "file count"
+params:
+  - name: path
+    default: "/workspace"
+steps:
+  - tool: run_command
+    description: "Count files in {path}"
+    args:
+      command: "find {path} -maxdepth 1 -type f | wc -l"
+  - tool: run_command
+    description: "List files for reference"
+    args:
+      command: "ls -la {path}"
+  - tool: summarize
+    args:
+      template: "Counted files in {path}"

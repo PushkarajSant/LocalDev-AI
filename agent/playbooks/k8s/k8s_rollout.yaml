@@ -1,0 +1,22 @@
+name: k8s_rollout
+description: "Manage deployment rollouts (status, restart, undo)"
+triggers:
+  - "rollout status"
+  - "rollout restart"
+  - "rollout undo"
+  - "restart deployment"
+  - "kubectl rollout"
+params:
+  - name: name
+    default: ""
+  - name: action
+    default: "status"
+    pattern: "rollout\\s+(status|restart|undo)"
+steps:
+  - tool: run_command
+    description: "Rollout {action} for deployment {name}"
+    args:
+      command: "kubectl rollout {action} deployment/{name}"
+  - tool: summarize
+    args:
+      template: "Rollout {action} completed for deployment {name}"

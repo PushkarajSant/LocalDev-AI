@@ -1,0 +1,19 @@
+name: create_folder
+description: "Create a new directory"
+triggers:
+  - "create.*(?:folder|directory|dir)"
+  - "make.*(?:folder|directory|dir)"
+  - "mkdir"
+  - "new.*(?:folder|directory|dir)"
+params:
+  - name: path
+    default: "/workspace/new_folder"
+steps:
+  - tool: file_ops
+    description: "Create directory {path}"
+    args:
+      operation: "create_directory"
+      path: "{path}"
+  - tool: summarize
+    args:
+      template: "Created directory {path}"

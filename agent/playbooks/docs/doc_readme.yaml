@@ -1,0 +1,74 @@
+name: doc_readme
+description: "Create a professional README.md"
+triggers:
+  - "create (?:a )?readme"
+  - "generate (?:a )?readme"
+  - "make (?:a )?readme"
+params:
+  - name: path
+    default: "/workspace"
+  - name: name
+    default: "My Project"
+steps:
+  - tool: file_ops
+    description: "Create README.md"
+    template_key: readme
+    args:
+      operation: "create_file"
+      path: "{path}/README.md"
+  - tool: summarize
+    args:
+      template: "Created README.md in {path}"
+templates:
+  readme: |
+    # {name}
+
+    ## Overview
+    Brief description of the project.
+
+    ## Prerequisites
+    - Requirement 1
+    - Requirement 2
+
+    ## Installation
+
+    ```bash
+    # Clone the repository
+    git clone <repository-url>
+    cd {name}
+
+    # Install dependencies
+    pip install -r requirements.txt
+    ```
+
+    ## Usage
+
+    ```bash
+    # Run the application
+    python main.py
+    ```
+
+    ## Configuration
+    | Variable | Description | Default |
+    |----------|-------------|---------|
+    | `PORT` | Application port | `8000` |
+
+    ## Project Structure
+    ```
+    {name}/
+    ├── src/
+    ├── tests/
+    ├── docs/
+    ├── requirements.txt
+    ├── Dockerfile
+    └── README.md
+    ```
+
+    ## Contributing
+    1. Fork the repository
+    2. Create a feature branch
+    3. Commit your changes
+    4. Push and open a Pull Request
+
+    ## License
+    MIT License
